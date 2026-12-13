@@ -1,0 +1,5 @@
+evaluation set,share of dry kept,share of flooded kept,random,block_1deg,block_2.5deg,block_5deg,block_10deg,event_5fold,country_5fold,leave_one_continent_out,gap random - continents
+all samples,1.0,1.0,0.94,0.932,0.928,0.924,0.921,0.931,0.921,0.913,0.027
+slope <= 5 deg (both classes),0.768,0.951,0.937,0.928,0.924,0.92,0.917,0.927,0.917,0.909,0.028
+hard negatives: dry only where HAND <= 10 m,0.687,1.0,0.921,0.911,0.906,0.901,0.897,0.909,0.897,0.887,0.034
+hard negatives + slope <= 5 deg,0.612,0.951,0.925,0.914,0.909,0.905,0.901,0.913,0.902,0.891,0.034

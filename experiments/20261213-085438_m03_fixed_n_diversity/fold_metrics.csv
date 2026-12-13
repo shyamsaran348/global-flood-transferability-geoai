@@ -1,0 +1,181 @@
+target,design,rep,n_events,transfer_auc
+Africa,single: Asia,0,40,0.9131983156148381
+Africa,single: Asia,1,40,0.89929381613001
+Africa,single: Asia,2,40,0.9085702001789626
+Africa,single: Asia,3,40,0.9089759130838446
+Africa,single: Asia,4,40,0.9067577288171438
+Africa,single: Europe,0,40,0.8883059096446553
+Africa,single: Europe,1,40,0.8985228884622651
+Africa,single: Europe,2,40,0.8932601498262347
+Africa,single: Europe,3,40,0.8826761769950433
+Africa,single: Europe,4,40,0.877126552013518
+Africa,single: North America,0,40,0.8979941798044155
+Africa,single: North America,1,40,0.8986933348265401
+Africa,single: North America,2,40,0.8860078054598489
+Africa,single: North America,3,40,0.9019756153285249
+Africa,single: North America,4,40,0.9109032507590298
+Africa,single: Oceania,0,40,0.8980362051814971
+Africa,single: Oceania,1,40,0.8974492973941467
+Africa,single: Oceania,2,40,0.8933115149237112
+Africa,single: Oceania,3,40,0.8939602782546243
+Africa,single: Oceania,4,40,0.8954363753368152
+Africa,single: South America,0,40,0.8964409740067957
+Africa,single: South America,1,40,0.8947719557435745
+Africa,single: South America,2,40,0.8967819565727025
+Africa,single: South America,3,40,0.8883852585740183
+Africa,single: South America,4,40,0.9002328994776708
+Africa,spread over all sources,0,40,0.9073817966325984
+Africa,spread over all sources,1,40,0.9108828304250447
+Africa,spread over all sources,2,40,0.9068024597454787
+Africa,spread over all sources,3,40,0.9149779367863847
+Africa,spread over all sources,4,40,0.9142345400625789
+Asia,single: Africa,0,40,0.9107589066407998
+Asia,single: Africa,1,40,0.9125013166913554
+Asia,single: Africa,2,40,0.905859471052944
+Asia,single: Africa,3,40,0.9098954765137001
+Asia,single: Africa,4,40,0.9112714310475878
+Asia,single: Europe,0,40,0.8751222450448377
+Asia,single: Europe,1,40,0.8842118732048149
+Asia,single: Europe,2,40,0.8968386750123059
+Asia,single: Europe,3,40,0.8927066643622907
+Asia,single: Europe,4,40,0.8967231759474946
+Asia,single: North America,0,40,0.8985119437016784
+Asia,single: North America,1,40,0.9057324850005326
+Asia,single: North America,2,40,0.9039903671804055
+Asia,single: North America,3,40,0.8890897323617102
+Asia,single: North America,4,40,0.9001214916765845
+Asia,single: Oceania,0,40,0.8913317072345615
+Asia,single: Oceania,1,40,0.8928010064813011
+Asia,single: Oceania,2,40,0.8952371610579761
+Asia,single: Oceania,3,40,0.8880505826027583
+Asia,single: Oceania,4,40,0.8911194404642231
+Asia,single: South America,0,40,0.9018635519615348
+Asia,single: South America,1,40,0.9070563721846485
+Asia,single: South America,2,40,0.9022443294941265
+Asia,single: South America,3,40,0.9024530919128453
+Asia,single: South America,4,40,0.9070208066865922
+Asia,spread over all sources,0,40,0.9103678721199211
+Asia,spread over all sources,1,40,0.9150309311290914
+Asia,spread over all sources,2,40,0.9099980483429584
+Asia,spread over all sources,3,40,0.9128524043987792
+Asia,spread over all sources,4,40,0.91226296998053
+Europe,single: Africa,0,40,0.7926077700518567
+Europe,single: Africa,1,40,0.807681484545391
+Europe,single: Africa,2,40,0.790140955583098
+Europe,single: Africa,3,40,0.8025212460783235
+Europe,single: Africa,4,40,0.7988568447888977
+Europe,single: Asia,0,40,0.8053286055012071
+Europe,single: Asia,1,40,0.8061796015369505
+Europe,single: Asia,2,40,0.8080274963987908
+Europe,single: Asia,3,40,0.8066343937025175
+Europe,single: Asia,4,40,0.8113126939969777
+Europe,single: North America,0,40,0.821608279001401
+Europe,single: North America,1,40,0.8198146619815115
+Europe,single: North America,2,40,0.8301535052879477
+Europe,single: North America,3,40,0.8209459537023145
+Europe,single: North America,4,40,0.8244890146290682
+Europe,single: Oceania,0,40,0.7748857931791294
+Europe,single: Oceania,1,40,0.7575156798324152
+Europe,single: Oceania,2,40,0.7768527792865585
+Europe,single: Oceania,3,40,0.7535167496581895
+Europe,single: Oceania,4,40,0.7650290361440626
+Europe,single: South America,0,40,0.8209766824239025
+Europe,single: South America,1,40,0.8015225948683113
+Europe,single: South America,2,40,0.8110002545031165
+Europe,single: South America,3,40,0.8231780195870746
+Europe,single: South America,4,40,0.8045050785970758
+Europe,spread over all sources,0,40,0.8218590059537403
+Europe,spread over all sources,1,40,0.8140003230111945
+Europe,spread over all sources,2,40,0.8272474702818222
+Europe,spread over all sources,3,40,0.8235901635608396
+Europe,spread over all sources,4,40,0.8116178660224054
+North America,single: Africa,0,40,0.8846530751024317
+North America,single: Africa,1,40,0.8881780340854013
+North America,single: Africa,2,40,0.8722518714045512
+North America,single: Africa,3,40,0.9030539603270372
+North America,single: Africa,4,40,0.8771878429299892
+North America,single: Asia,0,40,0.88479715102075
+North America,single: Asia,1,40,0.8799524687854361
+North America,single: Asia,2,40,0.8916399531684411
+North America,single: Asia,3,40,0.8944550068816552
+North America,single: Asia,4,40,0.8732293749139279
+North America,single: Europe,0,40,0.8871545267668661
+North America,single: Europe,1,40,0.8933607053069673
+North America,single: Europe,2,40,0.8876247148832015
+North America,single: Europe,3,40,0.8935156641343621
+North America,single: Europe,4,40,0.8954967080112342
+North America,single: Oceania,0,40,0.8585473945761521
+North America,single: Oceania,1,40,0.8547681528292694
+North America,single: Oceania,2,40,0.8653509344349273
+North America,single: Oceania,3,40,0.8471449047031798
+North America,single: Oceania,4,40,0.8541018963219074
+North America,single: South America,0,40,0.8842767418791286
+North America,single: South America,1,40,0.875452163985785
+North America,single: South America,2,40,0.869497666724131
+North America,single: South America,3,40,0.8803845638426275
+North America,single: South America,4,40,0.8669959354465547
+North America,spread over all sources,0,40,0.8871268122298968
+North America,spread over all sources,1,40,0.8827302848661519
+North America,spread over all sources,2,40,0.8707723421328287
+North America,spread over all sources,3,40,0.8858527387003348
+North America,spread over all sources,4,40,0.897829866754257
+Oceania,single: Africa,0,40,0.8562924937309284
+Oceania,single: Africa,1,40,0.8768750472068642
+Oceania,single: Africa,2,40,0.8679463409015379
+Oceania,single: Africa,3,40,0.8721827264418864
+Oceania,single: Africa,4,40,0.8746696463639385
+Oceania,single: Asia,0,40,0.8695228575636726
+Oceania,single: Asia,1,40,0.8706717064714946
+Oceania,single: Asia,2,40,0.8690939567660655
+Oceania,single: Asia,3,40,0.8718482997975769
+Oceania,single: Asia,4,40,0.8715763467174236
+Oceania,single: Europe,0,40,0.8677537142360796
+Oceania,single: Europe,1,40,0.8690078910994291
+Oceania,single: Europe,2,40,0.8589108753285597
+Oceania,single: Europe,3,40,0.8616535035046377
+Oceania,single: Europe,4,40,0.8555817056406537
+Oceania,single: North America,0,40,0.8666091913652981
+Oceania,single: North America,1,40,0.8739115702136016
+Oceania,single: North America,2,40,0.8707125536269978
+Oceania,single: North America,3,40,0.8653224663131815
+Oceania,single: North America,4,40,0.8835190810145321
+Oceania,single: South America,0,40,0.8567202653403426
+Oceania,single: South America,1,40,0.8373653905707121
+Oceania,single: South America,2,40,0.8500269532312154
+Oceania,single: South America,3,40,0.8517797705368743
+Oceania,single: South America,4,40,0.8543973515060878
+Oceania,spread over all sources,0,40,0.86031153320342
+Oceania,spread over all sources,1,40,0.868655316248225
+Oceania,spread over all sources,2,40,0.8469840912867459
+Oceania,spread over all sources,3,40,0.8904593076830116
+Oceania,spread over all sources,4,40,0.878936638946796
+South America,single: Africa,0,40,0.9318650925282344
+South America,single: Africa,1,40,0.9305949565525654
+South America,single: Africa,2,40,0.9249061075419892
+South America,single: Africa,3,40,0.9285282753775904
+South America,single: Africa,4,40,0.9364077552247817
+South America,single: Asia,0,40,0.9327862541983254
+South America,single: Asia,1,40,0.9346348373395931
+South America,single: Asia,2,40,0.937872500491316
+South America,single: Asia,3,40,0.9332599491636168
+South America,single: Asia,4,40,0.9339995922305796
+South America,single: Europe,0,40,0.902295742488727
+South America,single: Europe,1,40,0.9017939399551389
+South America,single: Europe,2,40,0.9214382493707314
+South America,single: Europe,3,40,0.9135113075593366
+South America,single: Europe,4,40,0.9051127675848447
+South America,single: North America,0,40,0.9181968647207039
+South America,single: North America,1,40,0.9305452343397854
+South America,single: North America,2,40,0.9269635276235457
+South America,single: North America,3,40,0.9242589217305417
+South America,single: North America,4,40,0.9225734391944945
+South America,single: Oceania,0,40,0.9027103694943152
+South America,single: Oceania,1,40,0.9060479784808186
+South America,single: Oceania,2,40,0.9105094812576491
+South America,single: Oceania,3,40,0.8945679799550921
+South America,single: Oceania,4,40,0.907293615081035
+South America,spread over all sources,0,40,0.938231158506655
+South America,spread over all sources,1,40,0.9255723683927777
+South America,spread over all sources,2,40,0.9345235192832217
+South America,spread over all sources,3,40,0.9293412296820194
+South America,spread over all sources,4,40,0.9343102920819409

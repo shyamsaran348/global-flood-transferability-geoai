@@ -1,0 +1,7 @@
+comparison,difference,CI low,CI high,share of resamples > 0
+random - event_5fold,0.0097,0.0083,0.0115,1.0
+random - leave_one_continent_out,0.0268,0.0243,0.0295,1.0
+event_5fold - block_1deg,-0.0013,-0.003,-0.0,0.01
+event_5fold - country_5fold,0.0098,0.0083,0.0112,1.0
+country_5fold - leave_one_continent_out,0.0073,0.0062,0.0084,1.0
+block_1deg - block_10deg,0.0113,0.0097,0.0133,1.0

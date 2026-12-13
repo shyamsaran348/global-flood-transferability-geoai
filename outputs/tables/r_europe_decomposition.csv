@@ -1,0 +1,9 @@
+group,events,samples,pooled ROC-AUC (unseen continent),median per-event ROC-AUC (unseen event)
+cause: snowmelt/ice,30,17987,0.792,0.847
+cause: heavy/torrential rain,58,34547,0.845,0.912
+flooded fraction: small,30,17837,0.918,0.935
+flooded fraction: medium,30,17958,0.83,0.891
+flooded fraction: large,29,17332,0.726,0.764
+country: United Kingdom,11,6491,0.636,0.705
+Europe without UK,78,46636,0.861,0.906
+"Europe, all",89,53127,0.831,0.886

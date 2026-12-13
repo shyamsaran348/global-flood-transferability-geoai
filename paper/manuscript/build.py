@@ -84,6 +84,12 @@ def supplementary():
     ag = pd.read_csv(t / "s_sen1floods11_gfd_agreement.csv")
     ag.columns = ["Event", "Cells", "Agreement", "Cohen's κ", "P(GFD flooded | hand-labelled flooded)",
                   "P(GFD flooded | hand-labelled dry)"]
+    ci = pd.read_csv(t / "r_bootstrap_ci.csv").rename(columns={"Unnamed: 0": "Scheme"})
+    diff = pd.read_csv(t / "r_bootstrap_differences.csv").round(3)
+    restricted = pd.read_csv(t / "r_restricted_evaluation.csv").set_index("evaluation set").T.reset_index()
+    restricted = restricted.rename(columns={"index": "Scheme / share"})
+    fixed_n = pd.read_csv(t / "m03_fixed_n_diversity.csv")
+    cov = pd.read_csv(t / "m04_coverage_by_continent.csv")
     return "\n\n".join([
         "# Supplementary Materials",
         "**How Well Do Machine-Learning Flood Extent Models Transfer to Unseen Regions? A Global Assessment "
@@ -100,6 +106,23 @@ def supplementary():
         "(b) Agreement between GFD and Sen1Floods11 labels where a GFD event covers the same place within "
         "±15 days of the Sentinel-1 acquisition.",
         table_md(ag),
+        "**Table S4.** (a) Pooled out-of-fold ROC-AUC of XGBoost by validation scheme with 95% event-bootstrap "
+        "confidence intervals (300 resamples of events), and the mean and s.d. over folds. (b) Paired differences "
+        "between schemes.",
+        table_md(ci),
+        table_md(diff),
+        "**Table S5.** Europe under leave-one-continent-out (pooled ROC-AUC) and per-event ROC-AUC under event "
+        "hold-out, by flood mechanism, flooded share of the event footprint (terciles) and country.",
+        table_md(pd.read_csv(t / "r_europe_decomposition.csv")),
+        "**Table S6.** Pooled out-of-fold ROC-AUC of XGBoost when the evaluation is restricted to gentle slopes "
+        "(where the GFD slope rule cannot act) and/or to low-lying non-flooded samples (HAND ≤ 10 m).",
+        table_md(restricted),
+        "**Table S7.** Fixed number of training events (40), drawn from a single source continent or spread over "
+        "all source continents: mean ROC-AUC on the held-out continent (five repeats).",
+        table_md(fixed_n),
+        "**Table S8.** Coverage of marginal and class-conditional (Mondrian) 90% conformal sets on each unseen "
+        "continent (XGBoost, Platt-calibrated on source events).",
+        table_md(cov),
     ])
 
 

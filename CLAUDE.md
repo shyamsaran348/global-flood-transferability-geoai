@@ -133,6 +133,10 @@ distribution of flood causes, native scale of the flooded band.
 - clear_perc filter is nearly inactive (≥99.9% of footprint pixels ≥ 0.8). The 0.8 rerun on 148 events gives identical AUC.
 - Sen1Floods11 check (`scripts/sen1floods11_check.py`): GFD-trained XGB gives AUC 0.856 on 16,056 hand-labelled 250 m cells
   (0.854 with those countries removed); GFD misses ~53% of hand-labelled flooded cells (κ 0.50) → GFD labels are conservative.
+- **Review-driven revisions (2026-12-13):** few-shot recalibration with labels from the same events was optimistic. Event-disjoint
+  labels from 5 events restore mean coverage (0.902) but 1 event makes it worse (0.867). Robustness: `scripts/robustness_checks.py`
+  (slope ≤ 5°, HAND ≤ 10 m negatives, event-bootstrap CIs, Europe decomposition: UK 0.636, large floods 0.726), `scripts/fixed_n_diversity.py`
+  (+0.011 for spread vs single source at N = 40), `scripts/morans_within_class.py`. The AOA now uses weights without the target continent (Europe 16.5% outside).
 - **Manuscript (Geographies/MDPI): `paper/manuscript/`.** Edit `manuscript_src.md` + `references.py` only; `python paper/manuscript/build.py`
   numbers citations by first appearance and writes `build/manuscript.docx` + `supplementary.docx`. Figures: `scripts/make_paper_figures.py`
   (600 dpi). Open items: `SUBMISSION_CHECKLIST.md` (names, CRediT, AI declaration, MDPI template, reviewers).

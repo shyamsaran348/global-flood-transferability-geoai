@@ -41,10 +41,20 @@ def conformal_threshold(p_cal, y_cal, alpha: float = 0.1) -> float:
     return float(np.quantile(scores, level, method="higher"))
 
 
-def prediction_sets(p, qhat: float) -> np.ndarray:
-    """Boolean array (n, 2): whether class 0 / class 1 is in each prediction set."""
+def conformal_threshold_mondrian(p_cal, y_cal, alpha: float = 0.1) -> tuple[float, float]:
+    """Class-conditional (Mondrian) thresholds (q_dry, q_flooded): 1-alpha coverage within each class."""
+    p_cal, y_cal = np.asarray(p_cal), np.asarray(y_cal)
+    return (conformal_threshold(p_cal[y_cal == 0], y_cal[y_cal == 0], alpha),
+            conformal_threshold(p_cal[y_cal == 1], y_cal[y_cal == 1], alpha))
+
+
+def prediction_sets(p, qhat) -> np.ndarray:
+    """Boolean array (n, 2): whether class 0 / class 1 is in each prediction set.
+
+    `qhat` is one threshold (marginal) or a (q_dry, q_flooded) pair (Mondrian)."""
     p = np.asarray(p)
-    return np.column_stack([1 - (1 - p) <= qhat, 1 - p <= qhat])
+    q0, q1 = qhat if isinstance(qhat, tuple) else (qhat, qhat)
+    return np.column_stack([1 - (1 - p) <= q0, 1 - p <= q1])
 
 
 def set_metrics(sets: np.ndarray, y) -> dict:

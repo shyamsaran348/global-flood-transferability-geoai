@@ -6,30 +6,30 @@
 
 | Continent | Threshold | DI threshold | Samples | Share (%) | ROC-AUC | ECE | n |
 |---|---|---|---|---|---|---|---|
-| Africa | Q3 + 1.5 IQR | 2.285 | inside | 94.5 | 0.928 | 0.054 | 72,877 |
-| Africa | Q3 + 1.5 IQR | 2.285 | outside | 5.5 | 0.916 | 0.109 | 4,226 |
-| Africa | 0.95 quantile | 2.581 | inside | 96.5 | 0.929 | 0.055 | 74,435 |
-| Africa | 0.95 quantile | 2.581 | outside | 3.5 | 0.904 | 0.128 | 2,668 |
-| Asia | Q3 + 1.5 IQR | 2.308 | inside | 89.2 | 0.922 | 0.025 | 202,154 |
-| Asia | Q3 + 1.5 IQR | 2.308 | outside | 10.8 | 0.907 | 0.038 | 24,532 |
-| Asia | 0.95 quantile | 2.475 | inside | 90.7 | 0.923 | 0.025 | 205,557 |
-| Asia | 0.95 quantile | 2.475 | outside | 9.3 | 0.902 | 0.037 | 21,129 |
-| Europe | Q3 + 1.5 IQR | 2.245 | inside | 80.2 | 0.842 | 0.054 | 42,586 |
-| Europe | Q3 + 1.5 IQR | 2.245 | outside | 19.8 | 0.779 | 0.11 | 10,541 |
-| Europe | 0.95 quantile | 2.6 | inside | 85.8 | 0.839 | 0.056 | 45,609 |
-| Europe | 0.95 quantile | 2.6 | outside | 14.2 | 0.768 | 0.113 | 7,518 |
-| North America | Q3 + 1.5 IQR | 2.278 | inside | 88.6 | 0.924 | 0.028 | 68,069 |
-| North America | Q3 + 1.5 IQR | 2.278 | outside | 11.4 | 0.842 | 0.028 | 8,797 |
-| North America | 0.95 quantile | 2.56 | inside | 91.1 | 0.922 | 0.027 | 70,040 |
-| North America | 0.95 quantile | 2.56 | outside | 8.9 | 0.836 | 0.034 | 6,826 |
-| Oceania | Q3 + 1.5 IQR | 2.259 | inside | 96.2 | 0.898 | 0.024 | 31,323 |
-| Oceania | Q3 + 1.5 IQR | 2.259 | outside | 3.8 | 0.843 | 0.109 | 1,225 |
-| Oceania | 0.95 quantile | 2.542 | inside | 97.4 | 0.897 | 0.024 | 31,687 |
-| Oceania | 0.95 quantile | 2.542 | outside | 2.6 | 0.849 | 0.116 | 861 |
-| South America | Q3 + 1.5 IQR | 2.281 | inside | 95.1 | 0.942 | 0.015 | 52,731 |
-| South America | Q3 + 1.5 IQR | 2.281 | outside | 4.9 | 0.945 | 0.025 | 2,690 |
-| South America | 0.95 quantile | 2.531 | inside | 96.3 | 0.942 | 0.015 | 53,386 |
-| South America | 0.95 quantile | 2.531 | outside | 3.7 | 0.937 | 0.029 | 2,035 |
+| Africa | Q3 + 1.5 IQR | 2.279 | inside | 94.5 | 0.928 | 0.055 | 72,873 |
+| Africa | Q3 + 1.5 IQR | 2.279 | outside | 5.5 | 0.917 | 0.106 | 4,230 |
+| Africa | 0.95 quantile | 2.56 | inside | 96.4 | 0.928 | 0.055 | 74,347 |
+| Africa | 0.95 quantile | 2.56 | outside | 3.6 | 0.906 | 0.12 | 2,756 |
+| Asia | Q3 + 1.5 IQR | 2.299 | inside | 89.0 | 0.922 | 0.025 | 201,797 |
+| Asia | Q3 + 1.5 IQR | 2.299 | outside | 11.0 | 0.909 | 0.038 | 24,889 |
+| Asia | 0.95 quantile | 2.434 | inside | 90.4 | 0.923 | 0.025 | 204,848 |
+| Asia | 0.95 quantile | 2.434 | outside | 9.6 | 0.904 | 0.036 | 21,838 |
+| Europe | Q3 + 1.5 IQR | 2.262 | inside | 83.5 | 0.841 | 0.054 | 44,336 |
+| Europe | Q3 + 1.5 IQR | 2.262 | outside | 16.5 | 0.769 | 0.113 | 8,791 |
+| Europe | 0.95 quantile | 2.561 | inside | 87.8 | 0.839 | 0.056 | 46,621 |
+| Europe | 0.95 quantile | 2.561 | outside | 12.2 | 0.758 | 0.115 | 6,506 |
+| North America | Q3 + 1.5 IQR | 2.264 | inside | 89.2 | 0.923 | 0.028 | 68,527 |
+| North America | Q3 + 1.5 IQR | 2.264 | outside | 10.8 | 0.842 | 0.031 | 8,339 |
+| North America | 0.95 quantile | 2.546 | inside | 91.7 | 0.922 | 0.027 | 70,467 |
+| North America | 0.95 quantile | 2.546 | outside | 8.3 | 0.836 | 0.041 | 6,399 |
+| Oceania | Q3 + 1.5 IQR | 2.271 | inside | 96.4 | 0.898 | 0.024 | 31,366 |
+| Oceania | Q3 + 1.5 IQR | 2.271 | outside | 3.6 | 0.843 | 0.113 | 1,182 |
+| Oceania | 0.95 quantile | 2.543 | inside | 97.4 | 0.897 | 0.024 | 31,701 |
+| Oceania | 0.95 quantile | 2.543 | outside | 2.6 | 0.848 | 0.116 | 847 |
+| South America | Q3 + 1.5 IQR | 2.288 | inside | 95.1 | 0.942 | 0.015 | 52,732 |
+| South America | Q3 + 1.5 IQR | 2.288 | outside | 4.9 | 0.944 | 0.024 | 2,689 |
+| South America | 0.95 quantile | 2.534 | inside | 96.3 | 0.942 | 0.015 | 53,379 |
+| South America | 0.95 quantile | 2.534 | outside | 3.7 | 0.935 | 0.027 | 2,042 |
 
 **Table S2.** Sensitivity to the cloud-free observation filter: the same 148 randomly selected events extracted with clear_perc ≥ 0.5 (main analysis) and ≥ 0.8 (XGBoost, five-fold).
 
@@ -80,3 +80,83 @@
 | Mekong | 1159 | 0.733 | 0.065 | 0.046 | 0.0 |
 | Nigeria | 650 | 0.914 | 0.794 | 0.763 | 0.011 |
 | Paraguay | 2401 | 0.906 | 0.671 | 0.711 | 0.052 |
+
+**Table S4.** (a) Pooled out-of-fold ROC-AUC of XGBoost by validation scheme with 95% event-bootstrap confidence intervals (300 resamples of events), and the mean and s.d. over folds. (b) Paired differences between schemes.
+
+| Scheme | pooled ROC-AUC | CI low | CI high | fold mean | fold s.d. | folds |
+|---|---|---|---|---|---|---|
+| random | 0.94 | 0.937 | 0.944 | 0.94 | 0.0 | 5 |
+| block_1deg | 0.932 | 0.928 | 0.936 | 0.932 | 0.004 | 5 |
+| block_2.5deg | 0.928 | 0.924 | 0.933 | 0.928 | 0.003 | 5 |
+| block_5deg | 0.924 | 0.92 | 0.929 | 0.924 | 0.006 | 5 |
+| block_10deg | 0.921 | 0.916 | 0.926 | 0.921 | 0.009 | 5 |
+| event_5fold | 0.931 | 0.926 | 0.935 | 0.931 | 0.008 | 5 |
+| country_5fold | 0.921 | 0.916 | 0.926 | 0.918 | 0.026 | 5 |
+| leave_one_continent_out | 0.913 | 0.908 | 0.919 | 0.906 | 0.04 | 6 |
+
+| comparison | difference | CI low | CI high | share of resamples > 0 |
+|---|---|---|---|---|
+| random - event_5fold | 0.01 | 0.008 | 0.012 | 1.0 |
+| random - leave_one_continent_out | 0.027 | 0.024 | 0.03 | 1.0 |
+| event_5fold - block_1deg | -0.001 | -0.003 | -0.0 | 0.01 |
+| event_5fold - country_5fold | 0.01 | 0.008 | 0.011 | 1.0 |
+| country_5fold - leave_one_continent_out | 0.007 | 0.006 | 0.008 | 1.0 |
+| block_1deg - block_10deg | 0.011 | 0.01 | 0.013 | 1.0 |
+
+**Table S5.** Europe under leave-one-continent-out (pooled ROC-AUC) and per-event ROC-AUC under event hold-out, by flood mechanism, flooded share of the event footprint (terciles) and country.
+
+| group | events | samples | pooled ROC-AUC (unseen continent) | median per-event ROC-AUC (unseen event) |
+|---|---|---|---|---|
+| cause: snowmelt/ice | 30 | 17987 | 0.792 | 0.847 |
+| cause: heavy/torrential rain | 58 | 34547 | 0.845 | 0.912 |
+| flooded fraction: small | 30 | 17837 | 0.918 | 0.935 |
+| flooded fraction: medium | 30 | 17958 | 0.83 | 0.891 |
+| flooded fraction: large | 29 | 17332 | 0.726 | 0.764 |
+| country: United Kingdom | 11 | 6491 | 0.636 | 0.705 |
+| Europe without UK | 78 | 46636 | 0.861 | 0.906 |
+| Europe, all | 89 | 53127 | 0.831 | 0.886 |
+
+**Table S6.** Pooled out-of-fold ROC-AUC of XGBoost when the evaluation is restricted to gentle slopes (where the GFD slope rule cannot act) and/or to low-lying non-flooded samples (HAND ≤ 10 m).
+
+| Scheme / share | all samples | slope <= 5 deg (both classes) | hard negatives: dry only where HAND <= 10 m | hard negatives + slope <= 5 deg |
+|---|---|---|---|---|
+| share of dry kept | 1.0 | 0.768 | 0.687 | 0.612 |
+| share of flooded kept | 1.0 | 0.951 | 1.0 | 0.951 |
+| random | 0.94 | 0.937 | 0.921 | 0.925 |
+| block_1deg | 0.932 | 0.928 | 0.911 | 0.914 |
+| block_2.5deg | 0.928 | 0.924 | 0.906 | 0.909 |
+| block_5deg | 0.924 | 0.92 | 0.901 | 0.905 |
+| block_10deg | 0.921 | 0.917 | 0.897 | 0.901 |
+| event_5fold | 0.931 | 0.927 | 0.909 | 0.913 |
+| country_5fold | 0.921 | 0.917 | 0.897 | 0.902 |
+| leave_one_continent_out | 0.913 | 0.909 | 0.887 | 0.891 |
+| gap random - continents | 0.027 | 0.028 | 0.034 | 0.034 |
+
+**Table S7.** Fixed number of training events (40), drawn from a single source continent or spread over all source continents: mean ROC-AUC on the held-out continent (five repeats).
+
+| target | single source continent | spread over all sources | spread - single |
+|---|---|---|---|
+| Africa | 0.897 | 0.911 | 0.014 |
+| Asia | 0.899 | 0.912 | 0.013 |
+| Europe | 0.801 | 0.82 | 0.019 |
+| North America | 0.879 | 0.885 | 0.006 |
+| Oceania | 0.865 | 0.869 | 0.004 |
+| South America | 0.921 | 0.932 | 0.011 |
+| mean | 0.877 | 0.888 | 0.011 |
+
+**Table S8.** Coverage of marginal and class-conditional (Mondrian) 90% conformal sets on each unseen continent (XGBoost, Platt-calibrated on source events).
+
+| region | conformal | roc_auc | ece | coverage | coverage_flooded | coverage_dry | mean_set_size |
+|---|---|---|---|---|---|---|---|
+| Africa | marginal | 0.927 | 0.07 | 0.879 | 0.804 | 0.953 | 1.063 |
+| Africa | mondrian | 0.927 | 0.07 | 0.882 | 0.815 | 0.948 | 1.063 |
+| Asia | marginal | 0.922 | 0.037 | 0.894 | 0.914 | 0.874 | 1.129 |
+| Asia | mondrian | 0.922 | 0.037 | 0.891 | 0.932 | 0.851 | 1.133 |
+| Europe | marginal | 0.826 | 0.046 | 0.819 | 0.767 | 0.87 | 1.123 |
+| Europe | mondrian | 0.826 | 0.046 | 0.819 | 0.796 | 0.843 | 1.128 |
+| North America | marginal | 0.915 | 0.021 | 0.897 | 0.869 | 0.925 | 1.134 |
+| North America | mondrian | 0.915 | 0.021 | 0.901 | 0.896 | 0.906 | 1.148 |
+| Oceania | marginal | 0.895 | 0.014 | 0.875 | 0.847 | 0.903 | 1.123 |
+| Oceania | mondrian | 0.895 | 0.014 | 0.875 | 0.873 | 0.876 | 1.126 |
+| South America | marginal | 0.943 | 0.018 | 0.904 | 0.92 | 0.888 | 1.079 |
+| South America | mondrian | 0.943 | 0.018 | 0.902 | 0.934 | 0.871 | 1.082 |

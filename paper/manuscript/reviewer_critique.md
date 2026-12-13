@@ -121,3 +121,36 @@ It should also tone down claims such as "first", which are not currently made an
 | 8 | M8 contributions paragraph + minor comments 2–14 | text | small |
 
 Doing items 1–7 before submission would pre-empt the most likely referee objections.
+
+---
+
+## Status after revision (2026-12-13)
+
+| Item | Outcome |
+|---|---|
+| M1 slope rule | Done. Slope ≤ 5° lowers ROC-AUC by 0.003–0.004 under every scheme (Table S6). The source of the 5° rule is still **[AUTHOR TO VERIFY]** in Tellman et al.'s Methods. |
+| M2 easy negatives | Done. With negatives restricted to HAND ≤ 10 m, ROC-AUC drops by ~0.02 and the scheme order is unchanged; the random-vs-continent gap is 0.027 → 0.034 (Table S6). |
+| M3 few-shot leakage | **Confirmed and changed the claim.** With event-disjoint labels, 5 events restore mean coverage (0.902 at k = 50) but 1 event makes it worse (0.867). The pixel design overstated recovery (0.918). Abstract, 3.4, 4.4, Conclusions and Figure 6 rewritten. |
+| M4 uncertainty | Done. Event-bootstrap CIs and paired differences (Table S4). All ladder steps are clear except unseen events vs 1° blocks (−0.001, CI −0.003–0.000). |
+| M5 number vs diversity | Done. At fixed N = 40, spreading events over continents beats single sources for every target (+0.011 mean; Table S7). |
+| M6 Europe | Done. Failures concentrate in UK events (0.636), large lowland floods (0.726) and snowmelt (0.792). "Domain limit" softened to "consistent with" (Table S5). |
+| M7 AOA leakage | Done. Weights come from a model without the target; Europe outside the AOA is 16.5% (was 19.8%) and the conclusions are unchanged. |
+| M8 novelty | Done. A contributions paragraph was added to the Introduction. |
+| Minor 1 (variability) | Fixed earlier. |
+| Minor 2 (pooled vs fold mean) | Stated in 2.5; pooled values are used for the CIs. |
+| Minor 3 (DFO, IGBP) | Defined. |
+| Minor 4 (abstract) | Rewritten. |
+| Minor 6 (event rainfall) | Stated in 2.2. |
+| Minor 7 (unweighted mean) | Stated. |
+| Minor 8 (Figure 4 caption) | Fixed. |
+| Minor 9 (Figure 6) | Redrawn with ranges. |
+| Minor 11 (Mondrian) | Added (Table S8). It balances the classes (flooded 0.854 → 0.874) but not overall coverage. |
+| Minor 5, 12 (references) | Open. Needs the author's reading. |
+| Minor 14 (Zenodo DOI) | Open. Do at submission. |
+
+### Additional flaws found in the second technical audit
+1. **Moran's I on pooled residuals is inflated by design.** Residual sign follows the class, and flooded samples cluster in space. Recomputed within each class: median I is 0.30 (flooded) and 0.24 (dry), significant in 98.5% and 97.6% of events. The conclusion holds, and the text and Methods are updated.
+2. **Land cover is not before the event for 2000–2001 events.** MCD12Q1 starts in 2001, so 19 events (2.2%) use land cover from the event year or later. Disclosed in Limitations.
+3. **Unverified citation.** The 5° slope rule had been attributed to Tellman et al. without reading the paper. It is now attributed to the GFD metadata and flagged for verification.
+4. **Notebook 07 could silently overwrite the leak-free AOA table.** Its cell now calls `scripts/aoa_threshold_sensitivity.py`.
+5. Checked and found correct: ECE, the conformal quantile (finite-sample "higher"), Moran's I formula (row-standardised kNN), seeded group folds, and event-disjoint calibration/test splits in M04.

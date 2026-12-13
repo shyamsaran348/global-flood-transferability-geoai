@@ -135,8 +135,9 @@ subprocess.run([sys.executable, str(REPO / "scripts/fig_training_diversity.py")]
 
 # Figure 6: conformal coverage on unseen continents and its recovery with local labels
 fs = pd.read_csv(T / "m04_fewshot_curve.csv")
+cov = pd.read_csv(T / "m04_coverage_by_continent.csv")
 fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 2.9), constrained_layout=True)
-k0 = fs[fs.k_target == 0].set_index("region").reindex(CONTINENTS)
+k0 = cov[cov.conformal == "marginal"].set_index("region").reindex(CONTINENTS)
 a.barh(short[::-1], k0.coverage.values[::-1], color=[ORANGE if r == "Europe" else BLUE for r in CONTINENTS[::-1]],
        height=0.6)
 a.axvline(0.9, color=INK, lw=1, ls="--")
@@ -145,15 +146,18 @@ for y, v in enumerate(k0.coverage.values[::-1]):
     a.text(v - 0.002, y, f"{v:.3f}", va="center", ha="right", fontsize=7, color="white")
 a.set_ylim(-0.5, 6.1), a.set_xlim(0.78, 0.94), a.set_xlabel("Empirical coverage of 90% conformal sets")
 a.set_title("(a) No target labels"), a.grid(axis="x", color=GRID, lw=0.6)
-for r in CONTINENTS:
-    g = fs[fs.region == r].sort_values("k_target")
-    eu = r == "Europe"
-    b.plot(g.k_target, g.coverage, color=ORANGE if eu else "#b4b2a9", lw=2 if eu else 1.1, marker="o",
-           ms=4 if eu else 2.5, zorder=3 if eu else 2)
+designs = [("pixels", "#b4b2a9", "same events as test (optimistic)", "--"),
+           ("events_1", ORANGE, "1 other event", "-"), ("events_5", BLUE, "5 other events", "-")]
+for d, c, lab, ls in designs:
+    g = fs[fs.design == d].groupby("k_target").coverage
+    mean, lo, hi = g.mean(), g.min(), g.max()
+    b.fill_between(mean.index, lo, hi, color=c, alpha=0.15, lw=0)
+    b.plot(mean.index, mean.values, color=c, lw=2, ls=ls, marker="o", ms=3.5, label=lab)
 b.axhline(0.9, color=INK, lw=1, ls="--")
 b.set_xticks([0, 25, 50, 100, 200]), b.set_xlabel("Labelled pixels from the unseen continent (k)")
-b.set_ylabel("Coverage"), b.set_title("(b) Local recalibration (Europe highlighted)")
-b.grid(axis="y", color=GRID, lw=0.6)
+b.set_ylabel("Coverage (mean; band = range of continents)", fontsize=7)
+b.set_title("(b) Local recalibration by label source")
+b.legend(fontsize=6.5, loc="lower left"), b.grid(axis="y", color=GRID, lw=0.6)
 save(fig, "fig6_conformal_coverage")
 
 # Figure 7: SHAP importance by continent and AOA
