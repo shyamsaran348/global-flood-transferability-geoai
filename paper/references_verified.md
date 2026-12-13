@@ -48,3 +48,9 @@ Full literature list with verification levels: `literature_review.md`.
 Sources: nature.com/articles/s41586-021-03695-w · onlinelibrary/doi 10.1111/2041-210X.13650 (via arxiv.org/abs/2005.07939) ·
 research-information.bris.ac.uk (Yamazaki 2019 PDF) · essd.copernicus.org/articles/13/4349/2021 ·
 nowpublishers.com/article/Details/MAL-101 · frontiersin.org/…/fenvs.2026.1896243/full · mdpi.com/2072-4292/18/21/3769
+
+## Added 2026-12-13 (close prior work, cited in Introduction and Discussion)
+- ✅ Ratté-Fortin, C., Chokmani, K., Turcotte, R. (2026). A transferable deep learning framework for flood mapping: spatial generalization across hydro-climatic regimes using satellite imagery. *Int. J. Appl. Earth Obs. Geoinf.* 149, 105321. doi:10.1016/j.jag.2026.105321. Leave-one-location-out over 18 events (C2S-MS), S1/S2 U-Nets. Publisher page blocked (403); details from search + SSRN preprint (10.2139/ssrn.6282373). Check the final author list on the version of record.
+- ✅ Kolluru, V. et al. (2026). Land cover and flood type govern the detection limits of satellite-based flood mapping across diverse global flood events. arXiv:2606.07780. Prithvi-EO-2.0 on 19 unseen events, 6 continents; tree cover/built-up IoU ≈ 4%.
+- ✅ Simantiris, G. et al. (2026). AIFloodSense. *Remote Sens.* 18(6), 938. doi:10.3390/rs18060938. Aerial images, 230 events; leave-one-continent-out (Africa weakest). LOCO details not read verbatim; check in the PDF.
+- ✅ Nisfer, I. et al. (2026). Conformal risk control for Sentinel-1 flood maps under event shift and local recalibration. arXiv:2611.33235, accepted at IEEE AGERS 2026. 10 leave-one-event-out folds; source thresholds fail in 8/10; local recalibration meets target in 0.95% (10 groups) / 8% (20 groups) of draws. Closest prior work for our conformal section.
