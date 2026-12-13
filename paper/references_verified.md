@@ -25,16 +25,25 @@ MCD12Q1 v061: cite the dataset DOI 10.5067/MODIS/MCD12Q1.061 (Friedl & Sulla-Men
 Copernicus GLO-30 DEM: cite the ESA/Copernicus DEM product handbook (check current version).
 TreeExplainer: Lundberg et al. (2020) Nature Machine Intelligence 2, 56–67, if exact tree SHAP is described (check before citing).
 
-## The two AI-plan citations flagged in CLAUDE.md
-- ⚠️ "2026 Frontiers in Env. Sci. review of ~200 flood susceptibility studies": the likely match is Sen & Das (2026),
-  "Geospatial AI for flood susceptibility mapping: a systematic literature review of parameters, methods,
-  uncertainty quantification, and resilience frameworks", *Front. Environ. Sci.*, doi:10.3389/fenvs.2026.1896243.
-  A table in it reports "182 (91.0%)", which implies about 200 studies, but the total was NOT confirmed. Read the full text.
-  Its stated gap (no calibrated, probabilistic outputs) supports our M04 framing.
-- ⚠️ "Nov 2026 Remote Sensing paper on Sen1Floods11 multi-source mapping": no exact match found. The closest is
-  "Integrating Multi-Source Geospatial Data and Evaluating Model Architecture for Deep Learning-Based Flood
-  Inundation Mapping", *Remote Sensing* 18(21), 3769 (https://www.mdpi.com/2072-4292/18/21/3769). Vol. 18 issue 21
-  would be about November 2026. Read it to confirm whether it uses Sen1Floods11 before citing it.
+## The two AI-plan citations flagged in CLAUDE.md: RESOLVED (full text read 2026-12-13)
+- ✅ Sen, D., Das, S. (2026). Geospatial AI for flood susceptibility mapping: a systematic literature review of parameters,
+  methods, uncertainty quantification, and resilience frameworks. *Front. Environ. Sci.* 14, 1896243 (19 Oct 2026).
+  doi:10.3389/fenvs.2026.1896243. **200 studies confirmed** ("compiles 200 peer-reviewed FSM studies (2010–2024) from 4,624
+  records"; PRISMA 635 − 435 = 200). Validation table (Table 3) verified. The numbers are descriptive, not meta-analytic. Safe to cite.
+- ✅ Ubaida, A., Haider, K.Z., Naqvi, S.A.A., Rehman, A., Aadil, F., Khalid, S. (2026). Integrating multi-source geospatial data
+  and evaluating model architecture for deep learning-based flood inundation mapping. *Remote Sens.* 18(21), 3769 (2 Nov 2026).
+  doi:10.3390/rs18213769. **Uses Sen1Floods11** (431 hand-labelled chips; Bolivia excluded). Event hold-out drops IoU by 24–26 points.
+  Safe to cite for "event-level evaluation"; it does NOT test cross-region transfer.
+- Neither paper undermines our novelty: A1 documents the validation gap; D6 shows the event-hold-out drop for deep learning on chips.
+
+## Tellman 2021 figures (checked against the abstract via Europe PMC; main text paywalled)
+"913 large flood events from 2000 to 2018" at "250-metre resolution"; "255-290 million people directly affected";
+"total population in locations with satellite-observed inundation grew by 58-86 million from 2000 to 2015", an "increase of 20 to
+24 per cent in the proportion of the global population exposed to floods". The 20–24% is the change in the *share* of the
+population exposed, not the population growth. Limitations in the main text (cloud, short or urban floods) are not yet checked:
+read the paper's Methods/Discussion with library access before citing them.
+
+Full literature list with verification levels: `literature_review.md`.
 
 Sources: nature.com/articles/s41586-021-03695-w · onlinelibrary/doi 10.1111/2041-210X.13650 (via arxiv.org/abs/2005.07939) ·
 research-information.bris.ac.uk (Yamazaki 2019 PDF) · essd.copernicus.org/articles/13/4349/2021 ·
