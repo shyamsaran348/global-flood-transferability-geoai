@@ -103,6 +103,59 @@ def supplementary():
     ])
 
 
+FONT = "Times New Roman"
+JUSTIFIED_STYLES = ("BodyText", "FirstParagraph", "Compact", "Abstract", "ImageCaption", "TableCaption")
+
+
+def reference_docx() -> Path:
+    """pandoc's default reference.docx restyled: Times New Roman throughout, justified body text,
+    centred title, black headings."""
+    import zipfile
+
+    default = OUT / "_pandoc_default.docx"
+    default.write_bytes(subprocess.run(["pandoc", "--print-default-data-file", "reference.docx"],
+                                       check=True, capture_output=True).stdout)
+    ref = OUT / "reference.docx"
+    with zipfile.ZipFile(default) as zin, zipfile.ZipFile(ref, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            xml = zin.read(item.filename)
+            if item.filename == "word/styles.xml":
+                x = xml.decode()
+                # explicit fonts everywhere; theme-font attributes would otherwise override them
+                x = re.sub(r'\s*w:(ascii|hAnsi|eastAsia|cs)Theme="[^"]*"', "", x)
+                x = re.sub(r"<w:rFonts[^>]*/>", f'<w:rFonts w:ascii="{FONT}" w:hAnsi="{FONT}" '
+                                                 f'w:eastAsia="{FONT}" w:cs="{FONT}"/>', x)
+                x = x.replace("<w:rPrDefault><w:rPr>",
+                              f'<w:rPrDefault><w:rPr><w:rFonts w:ascii="{FONT}" w:hAnsi="{FONT}" '
+                              f'w:eastAsia="{FONT}" w:cs="{FONT}"/>', 1)
+                x = re.sub(r'<w:color w:val="[0-9A-Fa-f]{6}"[^>]*/>', '<w:color w:val="000000"/>', x)
+                for sid in JUSTIFIED_STYLES:
+                    x = _set_jc(x, sid, "both")
+                x = _set_jc(x, "Title", "center")
+                xml = x.encode()
+            elif item.filename == "word/theme/theme1.xml":
+                xml = re.sub(rb'<a:latin typeface="[^"]*"', b'<a:latin typeface="' + FONT.encode() + b'"', xml)
+            zout.writestr(item, xml)
+    default.unlink()
+    return ref
+
+
+def _set_jc(styles_xml: str, style_id: str, value: str) -> str:
+    m = re.search(rf'<w:style [^>]*w:styleId="{style_id}"[^>]*>.*?</w:style>', styles_xml, re.S)
+    if not m:
+        return styles_xml
+    block = re.sub(r"<w:jc [^>]*/>", "", m.group(0))
+    jc = f'<w:jc w:val="{value}"/>'
+    if "<w:pPr>" in block:
+        block = block.replace("<w:pPr>", "<w:pPr>" + jc, 1)
+    elif "<w:pPr/>" in block:
+        block = block.replace("<w:pPr/>", f"<w:pPr>{jc}</w:pPr>", 1)
+    else:
+        block = re.sub(r"(<w:style [^>]*>(?:\s*<w:(?:name|basedOn|next|uiPriority|qFormat|unhideWhenUsed)[^>]*/>)*)",
+                       rf"\1<w:pPr>{jc}</w:pPr>", block, count=1)
+    return styles_xml.replace(m.group(0), block)
+
+
 def main():
     src = (HERE / "manuscript_src.md").read_text()
     body, order = number_citations(src)
@@ -111,9 +164,10 @@ def main():
     body += "\n" + "\n".join(f"{order[k]}. {REFS[k]}" for k in refs) + "\n"
     (OUT / "manuscript.md").write_text(body)
     (OUT / "supplementary.md").write_text(supplementary())
+    ref = reference_docx()
     for name in ("manuscript", "supplementary"):
         subprocess.run(["pandoc", str(OUT / f"{name}.md"), "-o", str(OUT / f"{name}.docx"),
-                        "--resource-path", str(HERE)], check=True, cwd=HERE)
+                        "--reference-doc", str(ref), "--resource-path", str(HERE)], check=True, cwd=HERE)
     unused = sorted(set(REFS) - set(order))
     words = len(re.sub(r"[*\[\]]", "", src.split("**Abstract:**")[1].split("**Keywords:**")[0]).split())
     print(f"{len(order)} references cited; unused keys: {unused or 'none'}; abstract {words} words")

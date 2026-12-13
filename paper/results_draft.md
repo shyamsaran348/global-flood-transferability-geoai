@@ -56,9 +56,9 @@ whereas the same configuration reaches only 0.867 on the held-out continent, a g
 (the same size as in our 15-event pilot). As training events increase, the two scores converge from
 both sides: internal AUC *falls* (0.966 → 0.947 at 320 events), because a random split over many
 heterogeneous events is a harder task, while transfer AUC rises (0.867 → 0.902). The gap shrinks
-to 0.063 at 80 events and 0.044 at 320 events. Between-draw variability in transfer AUC (s.d. ≈ 0.04)
-is several times the variability of internal AUC (s.d. ≤ 0.014), so a single internal score says
-little about how a model will transfer.
+to 0.063 at 80 events and 0.044 at 320 events. Differences between held-out continents (s.d. of continent means ≈ 0.04) are much larger than
+differences between random draws of training events (within-continent s.d. ≤ 0.013), so the target
+region matters more than which events were drawn.
 
 Diversity does not close the gap everywhere. For South America (0.037 → 0.003), Africa
 (0.076 → 0.020) and Asia (0.064 → 0.022), the gap nearly vanishes at 320 events. North America
