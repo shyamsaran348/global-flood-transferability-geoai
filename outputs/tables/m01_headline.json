@@ -1,0 +1,10 @@
+{
+  "total_events": 913,
+  "unique_primary_countries": 110,
+  "unique_countries_any": 168,
+  "missing_event_ids": 0,
+  "unmapped_continent": 0,
+  "nominal_scale_m": 250,
+  "crs": "EPSG:4326",
+  "largest_continent_share": 0.4359255202628697
+}

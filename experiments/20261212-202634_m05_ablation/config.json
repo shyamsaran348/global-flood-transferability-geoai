@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "ablations": {
+    "A1_terrain": [
+      "elevation",
+      "slope"
+    ],
+    "A2_terrain_hydro": [
+      "elevation",
+      "slope",
+      "hand",
+      "log_upa",
+      "twi",
+      "dist_river"
+    ],
+    "A3_terrain_hydro_meteo": [
+      "elevation",
+      "slope",
+      "hand",
+      "log_upa",
+      "twi",
+      "dist_river",
+      "precip_event",
+      "precip_7d",
+      "precip_30d",
+      "sm_antecedent",
+      "snowmelt_30d"
+    ],
+    "A4_all": [
+      "elevation",
+      "slope",
+      "hand",
+      "log_upa",
+      "twi",
+      "dist_river",
+      "precip_event",
+      "precip_7d",
+      "precip_30d",
+      "sm_antecedent",
+      "snowmelt_30d",
+      "lc_forest",
+      "lc_shrub_grass",
+      "lc_wetland",
+      "lc_cropland",
+      "lc_urban",
+      "lc_barren_snow"
+    ],
+    "A5_static_only": [
+      "elevation",
+      "slope",
+      "hand",
+      "log_upa",
+      "twi",
+      "dist_river",
+      "lc_forest",
+      "lc_shrub_grass",
+      "lc_wetland",
+      "lc_cropland",
+      "lc_urban",
+      "lc_barren_snow"
+    ],
+    "A6_no_terrain": [
+      "hand",
+      "log_upa",
+      "twi",
+      "dist_river",
+      "precip_event",
+      "precip_7d",
+      "precip_30d",
+      "sm_antecedent",
+      "snowmelt_30d",
+      "lc_forest",
+      "lc_shrub_grass",
+      "lc_wetland",
+      "lc_cropland",
+      "lc_urban",
+      "lc_barren_snow"
+    ]
+  }
+}

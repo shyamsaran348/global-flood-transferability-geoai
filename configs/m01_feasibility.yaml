@@ -1,0 +1,21 @@
+# Milestone 01: dataset feasibility
+seed: 42
+gfd_collection: GLOBAL_FLOOD_DB/MODIS_EVENTS/V1
+dem_collection: COPERNICUS/DEM/GLO30_2024_1   # GLO30 v1 deprecated
+dem_band: DEM
+
+sampling:
+  label_band: flooded
+  mask_perm_water: true        # drop pixels where jrc_perm_water == 1
+  min_clear_frac: 0.5          # clear_perc is a 0-1 fraction; pilot choice, sensitivity test later
+  n_per_class: 300
+  tile_scale: 4
+  scale: 250                   # flooded band nominalScale(), notebook 02
+  min_flooded_pixels: 1000     # skip events too small to sample
+
+pilot_event_ids: []            # fill after reviewing the inventory (12-15 events)
+
+paths:
+  inventory_csv: data/raw/gfd_inventory.csv
+  tables_dir: outputs/tables
+  figures_dir: outputs/figures

@@ -1,0 +1,5 @@
+filter,scheme,roc_auc,pr_auc,mcc,ece,n_events,n_samples
+clear>=0.5,group_event_id,0.92,0.927,0.685,0.032,148.0,88030.0
+clear>=0.5,random,0.953,0.954,0.766,0.021,148.0,88030.0
+clear>=0.8,group_event_id,0.92,0.927,0.687,0.032,148.0,88029.0
+clear>=0.8,random,0.952,0.954,0.765,0.02,148.0,88029.0

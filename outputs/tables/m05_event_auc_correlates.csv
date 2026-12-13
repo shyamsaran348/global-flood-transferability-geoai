@@ -1,0 +1,10 @@
+variable,spearman_rho,p
+abs_lat,-0.411,0.0
+mean_slope,-0.001,0.978
+mean_hand,-0.091,0.007
+precip_event,0.107,0.002
+snowmelt,-0.412,0.0
+elev,-0.304,0.0
+flood_fraction,-0.332,0.0
+dfo_severity,-0.026,0.447
+year,0.064,0.058

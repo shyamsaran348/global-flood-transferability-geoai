@@ -1,0 +1,7 @@
+ablation,event_5fold,leave_one_continent_out,random,gap_random_minus_loco
+A1_terrain,0.855,0.834,0.856,0.022
+A2_terrain_hydro,0.909,0.885,0.91,0.025
+A3_terrain_hydro_meteo,0.918,0.893,0.927,0.034
+A4_all,0.931,0.906,0.94,0.034
+A5_static_only,0.921,0.897,0.923,0.026
+A6_no_terrain,0.913,0.893,0.923,0.03

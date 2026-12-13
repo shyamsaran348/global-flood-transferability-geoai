@@ -1,0 +1,880 @@
+id,primary_iso3,primary_country,continent,cause_group,year,dfo_severity,n_countries,n_flooded,n_dry
+1586,AUS,Australia,Oceania,monsoon,2000,2.0,1,5888,24773935
+1587,MDG,Madagascar,Africa,tropical cyclone,2000,1.0,1,4237,4036447
+1595,ROU,Romania,Europe,snowmelt/ice,2000,2.0,10,2235,10171448
+1614,THA,Thailand,Asia,monsoon,2000,1.0,4,72221,9264759
+1627,CHN,China,Asia,tropical cyclone,2000,1.0,4,19710,9920151
+1631,CHN,China,Asia,heavy/torrential rain,2000,1.0,2,1878,5381592
+1641,IND,India,Asia,monsoon,2000,2.0,5,276305,18373728
+1725,RUS,Russia,Europe,snowmelt/ice,2001,2.0,4,1192203,143757857
+1747,IND,India,Asia,monsoon,2001,2.0,2,8856,5688912
+1772,SDN,Sudan,Africa,heavy/torrential rain,2001,1.0,3,24058,26472492
+1778,TCD,Chad,Africa,heavy/torrential rain,2001,1.0,5,64076,16412902
+1781,KHM,Cambodia,Asia,monsoon,2001,2.0,4,444228,6676781
+1789,IND,India,Asia,heavy/torrential rain,2001,1.0,4,79906,12763394
+1791,IND,India,Asia,heavy/torrential rain,2001,1.0,4,72654,12770646
+1793,GIN,Guinea,Africa,heavy/torrential rain,2001,2.0,4,15042,19316544
+1810,ARG,Argentina,South America,heavy/torrential rain,2001,2.0,1,328979,23884370
+1818,NIC,Nicaragua,North America,tropical cyclone,2001,1.0,6,17953,5974546
+1829,USA,United States,North America,heavy/torrential rain,2001,1.0,1,27512,25479763
+1840,USA,United States,North America,heavy/torrential rain,2001,1.0,1,79901,20981162
+1885,BRA,Brazil,South America,heavy/torrential rain,2002,1.0,1,58085,16957516
+1907,ETH,Ethiopia,Africa,heavy/torrential rain,2002,1.0,2,3826,10303246
+1910,RUS,Russia,Europe,snowmelt/ice,2002,1.0,2,463489,27123546
+1917,SDN,Sudan,Africa,heavy/torrential rain,2002,2.0,12,64290,40076588
+1919,USA,United States,North America,heavy/torrential rain,2002,1.0,2,59690,47855702
+1921,RUS,Russia,Europe,heavy/torrential rain,2002,1.0,2,216396,15477253
+1925,PRY,Paraguay,South America,heavy/torrential rain,2002,1.0,5,48680,27300507
+1931,RUS,Russia,Europe,snowmelt/ice,2002,1.0,1,136257,16800032
+1938,SYR,Syria,Asia,dam/levee failure,2002,1.0,6,4963,3126794
+1939,URY,Uruguay,South America,heavy/torrential rain,2002,1.0,3,70642,12451971
+1943,USA,United States,North America,heavy/torrential rain,2002,2.0,2,20989,21682970
+1951,CUB,Cuba,North America,heavy/torrential rain,2002,1.0,1,2926,1592817
+1962,RUS,Russia,Europe,heavy/torrential rain,2002,2.0,6,20296,8038136
+1971,CHN,China,Asia,heavy/torrential rain,2002,1.0,1,187780,16722297
+1972,USA,United States,North America,heavy/torrential rain,2002,2.0,2,23213,14225828
+1974,IND,India,Asia,monsoon,2002,1.0,6,490871,18794888
+1977,COL,Colombia,South America,heavy/torrential rain,2002,1.0,2,43090,2824595
+1979,USA,United States,North America,heavy/torrential rain,2002,1.0,2,14160,26143812
+1981,PHL,Philippines,Asia,monsoon,2002,1.0,1,27792,1875339
+1985,NZL,New Zealand,Oceania,heavy/torrential rain,2002,1.0,1,2521,889711
+1991,VNM,Vietnam,Asia,monsoon,2002,1.0,4,571090,3832179
+1995,ROU,Romania,Europe,heavy/torrential rain,2002,1.0,4,3997,3468544
+1996,VEN,Venezuela,South America,heavy/torrential rain,2002,1.0,4,514891,23805683
+1997,RUS,Russia,Europe,heavy/torrential rain,2002,1.0,3,7313,3223343
+1998,PHL,Philippines,Asia,tropical cyclone,2002,1.0,1,19541,1883590
+1999,NPL,Nepal,Asia,monsoon,2002,1.0,4,597133,12246167
+2007,USA,United States,North America,snowmelt/ice,2002,1.0,2,219241,10069984
+2019,CHN,China,Asia,heavy/torrential rain,2002,1.0,1,2492,114217
+2023,CHN,China,Asia,heavy/torrential rain,2002,1.0,1,113634,7468116
+2024,DEU,Germany,Europe,heavy/torrential rain,2002,2.0,15,37231,12432029
+2029,IRN,Iran,Asia,heavy/torrential rain,2002,1.0,2,1105,515362
+2035,VNM,Vietnam,Asia,heavy/torrential rain,2002,2.0,2,22663,3202582
+2039,THA,Thailand,Asia,monsoon,2002,2.0,6,940569,10835858
+2041,MMR,Myanmar,Asia,monsoon,2002,2.0,3,101979,3300524
+2042,CHL,Chile,South America,heavy/torrential rain,2002,1.0,2,8779,1603886
+2045,KOR,South Korea,Asia,heavy/torrential rain,2002,1.0,2,2630,664767
+2046,RUS,Russia,Europe,heavy/torrential rain,2002,1.0,2,9515,2292409
+2049,IND,India,Asia,monsoon,2002,1.0,1,2547,4040791
+2052,FRA,France,Europe,heavy/torrential rain,2002,1.0,3,4234,3058844
+2056,USA,United States,North America,heavy/torrential rain,2002,1.0,2,23138,6561769
+2059,VNM,Vietnam,Asia,heavy/torrential rain,2002,2.0,4,111620,2793697
+2060,ALB,Albania,Europe,heavy/torrential rain,2002,1.0,10,9842,2296412
+2061,THA,Thailand,Asia,monsoon,2002,1.0,6,587258,7614199
+2063,USA,United States,North America,tropical cyclone,2002,1.0,1,40587,2028079
+2064,USA,United States,North America,heavy/torrential rain,2002,1.0,3,47341,2369905
+2066,USA,United States,North America,heavy/torrential rain,2002,1.0,1,38847,3091202
+2070,ARG,Argentina,South America,heavy/torrential rain,2002,1.0,5,448499,37513251
+2073,URY,Uruguay,South America,heavy/torrential rain,2002,1.0,5,346353,32365969
+2075,USA,United States,North America,heavy/torrential rain,2002,2.0,1,42600,427406
+2076,USA,United States,North America,heavy/torrential rain,2002,1.0,2,62073,14524357
+2077,VNM,Vietnam,Asia,heavy/torrential rain,2002,1.0,3,97446,1396786
+2079,CHN,China,Asia,heavy/torrential rain,2002,1.0,1,33265,1835415
+2090,NZL,New Zealand,Oceania,heavy/torrential rain,2002,1.0,1,1172,953491
+2097,MAR,Morocco,Africa,heavy/torrential rain,2002,2.0,1,5571,1106485
+2099,ITA,Italy,Europe,heavy/torrential rain,2002,1.0,12,36601,3928445
+2103,FRA,France,Europe,heavy/torrential rain,2002,1.0,5,16842,3046236
+2104,USA,United States,North America,heavy/torrential rain,2002,1.0,1,75806,2539029
+2106,IDN,Indonesia,Asia,heavy/torrential rain,2002,1.0,1,17341,2650667
+2115,USA,United States,North America,heavy/torrential rain,2003,1.0,1,277813,34635911
+2116,GBR,United Kingdom,Europe,heavy/torrential rain,2003,1.0,2,147580,3989113
+2117,DEU,Germany,Europe,heavy/torrential rain,2003,1.0,7,66763,18688316
+2119,MWI,Malawi,Africa,heavy/torrential rain,2003,1.0,5,38423,17260742
+2120,BOL,Bolivia,South America,heavy/torrential rain,2003,1.0,3,6721,18263657
+2127,IDN,Indonesia,Asia,heavy/torrential rain,2003,2.0,2,3320,2333947
+2130,ARG,Argentina,South America,heavy/torrential rain,2003,1.0,1,154086,9014755
+2134,MYS,Malaysia,Asia,heavy/torrential rain,2003,1.0,4,36158,2437003
+2136,GBR,United Kingdom,Europe,heavy/torrential rain,2003,1.0,2,19160,4117533
+2137,AUS,Australia,Oceania,heavy/torrential rain,2003,1.0,1,94117,16357428
+2138,PER,Peru,South America,heavy/torrential rain,2003,1.0,3,316544,17953834
+2140,ITA,Italy,Europe,heavy/torrential rain,2003,1.0,4,24040,2254766
+2143,AUS,Australia,Oceania,heavy/torrential rain,2003,1.0,1,60600,14471306
+2145,PER,Peru,South America,heavy/torrential rain,2003,1.0,7,59406,49370632
+2148,IDN,Indonesia,Asia,heavy/torrential rain,2003,1.0,1,15957,1403624
+2152,AUS,Australia,Oceania,heavy/torrential rain,2003,1.0,1,4461,3051352
+2154,AUS,Australia,Oceania,heavy/torrential rain,2003,1.0,1,6831,11544117
+2158,IDN,Indonesia,Asia,heavy/torrential rain,2003,1.0,1,9725,1409856
+2160,PAK,Pakistan,Asia,heavy/torrential rain,2003,1.0,4,135052,18306644
+2161,ZMB,Zambia,Africa,heavy/torrential rain,2003,2.0,7,413983,31854615
+2162,AGO,Angola,Africa,heavy/torrential rain,2003,1.0,5,218468,19430150
+2167,USA,United States,North America,heavy/torrential rain,2003,1.0,1,278510,38122188
+2169,ESP,Spain,Europe,heavy/torrential rain,2003,1.0,6,23826,5288611
+2170,AUS,Australia,Oceania,heavy/torrential rain,2003,1.0,1,287995,41761803
+2172,GRC,Greece,Europe,heavy/torrential rain,2003,1.0,10,27129,2279125
+2173,BRA,Brazil,South America,monsoon,2003,1.0,1,75969,16939632
+2174,TUR,Türkiye,Asia,heavy/torrential rain,2003,1.0,12,61490,2643691
+2175,TUR,Türkiye,Asia,heavy/torrential rain,2003,1.0,7,45113,3086644
+2176,AUS,Australia,Oceania,heavy/torrential rain,2003,1.0,1,32358,6613472
+2177,USA,United States,North America,heavy/torrential rain,2003,1.0,1,38985,9925749
+2178,MOZ,Mozambique,Africa,heavy/torrential rain,2003,1.0,3,15693,6059671
+2179,ESP,Spain,Europe,heavy/torrential rain,2003,1.0,5,8883,3054195
+2180,AUS,Australia,Oceania,heavy/torrential rain,2003,1.0,1,106849,9720980
+2181,ZMB,Zambia,Africa,heavy/torrential rain,2003,2.0,3,6983,5190726
+2182,USA,United States,North America,snowmelt/ice,2003,1.0,2,142380,38540025
+2183,USA,United States,North America,heavy/torrential rain,2003,1.0,1,97908,16531893
+2187,UKR,Ukraine,Europe,snowmelt/ice,2003,1.0,5,239275,13255919
+2191,RUS,Russia,Europe,snowmelt/ice,2003,1.0,2,79831,2222093
+2193,BLR,Belarus,Europe,snowmelt/ice,2003,1.0,9,749249,24505461
+2194,MOZ,Mozambique,Africa,heavy/torrential rain,2003,1.0,2,3991,3735958
+2198,CAN,Canada,North America,snowmelt/ice,2003,1.0,1,3027,3309666
+2206,AZE,Azerbaijan,Asia,heavy/torrential rain,2003,1.0,6,46978,2249434
+2208,RUS,Russia,Europe,snowmelt/ice,2003,1.0,2,2934173,50154201
+2209,RUS,Russia,Europe,snowmelt/ice,2003,1.0,6,610347,27520396
+2214,RUS,Russia,Europe,snowmelt/ice,2003,1.0,4,1608461,64099715
+2216,ARG,Argentina,South America,heavy/torrential rain,2003,2.0,4,429928,19190798
+2220,PNG,Papua New Guinea,Oceania,heavy/torrential rain,2003,1.0,2,9235,1351563
+2221,RUS,Russia,Europe,snowmelt/ice,2003,1.0,1,345030,39536875
+2222,IDN,Indonesia,Asia,heavy/torrential rain,2003,1.0,1,6499,1318668
+2224,ETH,Ethiopia,Africa,heavy/torrential rain,2003,1.0,2,3357,8383932
+2225,USA,United States,North America,heavy/torrential rain,2003,2.0,1,374094,19369015
+2238,RUS,Russia,Europe,snowmelt/ice,2003,1.0,1,1016111,39882003
+2248,BGD,Bangladesh,Asia,monsoon,2003,2.0,7,1435458,29196117
+2253,USA,United States,North America,heavy/torrential rain,2003,1.0,1,64167,7038606
+2257,BGD,Bangladesh,Asia,monsoon,2003,1.0,3,26486,608362
+2261,CHN,China,Asia,heavy/torrential rain,2003,1.0,1,294482,20582511
+2264,PHL,Philippines,Asia,heavy/torrential rain,2003,1.0,1,9382,1893749
+2269,CHN,China,Asia,heavy/torrential rain,2003,2.0,1,159237,7957948
+2273,USA,United States,North America,heavy/torrential rain,2003,2.0,2,16643,22932450
+2276,MMR,Myanmar,Asia,monsoon,2003,1.0,4,194523,4583770
+2279,PAK,Pakistan,Asia,monsoon,2003,1.0,6,677115,28797482
+2284,PHL,Philippines,Asia,tropical cyclone,2003,1.0,1,7740,1895391
+2296,CHN,China,Asia,heavy/torrential rain,2003,1.0,3,330125,12334630
+2303,TCD,Chad,Africa,heavy/torrential rain,2003,1.0,5,111796,25681421
+2311,NGA,Nigeria,Africa,heavy/torrential rain,2003,1.0,6,66101,23984987
+2314,NGA,Nigeria,Africa,heavy/torrential rain,2003,1.0,4,11973,7060016
+2316,SEN,Senegal,Africa,heavy/torrential rain,2003,1.0,10,69607,25964225
+2320,MLI,Mali,Africa,heavy/torrential rain,2003,1.0,11,120384,43054436
+2330,AUS,Australia,Oceania,heavy/torrential rain,2003,2.0,1,1581,652605
+2332,CHN,China,Asia,heavy/torrential rain,2003,2.0,1,348532,19123458
+2336,RUS,Russia,Europe,heavy/torrential rain,2003,1.0,1,26176,2536650
+2337,CHN,China,Asia,heavy/torrential rain,2003,1.0,1,119791,4073815
+2338,IND,India,Asia,monsoon,2003,1.0,2,157324,5540444
+2342,USA,United States,North America,heavy/torrential rain,2003,2.0,1,4198,7098575
+2345,NGA,Nigeria,Africa,heavy/torrential rain,2003,1.0,4,54353,8328805
+2347,THA,Thailand,Asia,monsoon,2003,1.0,6,178717,7089430
+2348,KOR,South Korea,Asia,tropical cyclone,2003,1.0,2,4138,577114
+2356,MEX,Mexico,North America,tropical cyclone,2003,1.0,2,73935,6526874
+2359,FRA,France,Europe,heavy/torrential rain,2003,1.0,4,5606,3057472
+2361,NGA,Nigeria,Africa,heavy/torrential rain,2003,1.0,3,35461,5991418
+2366,USA,United States,North America,heavy/torrential rain,2003,2.0,2,44470,10836995
+2368,VNM,Vietnam,Asia,heavy/torrential rain,2003,1.0,2,25117,1469127
+2370,THA,Thailand,Asia,monsoon,2003,2.0,6,175894,4906068
+2372,BRA,Brazil,South America,heavy/torrential rain,2003,1.0,3,13538,5652340
+2380,HTI,Haiti,North America,heavy/torrential rain,2003,1.0,6,4573,702283
+2381,ARG,Argentina,South America,heavy/torrential rain,2003,1.0,1,114933,19550964
+2386,ESP,Spain,Europe,heavy/torrential rain,2003,1.0,1,25269,749671
+2395,FRA,France,Europe,heavy/torrential rain,2003,2.0,5,52543,8726529
+2403,IDN,Indonesia,Asia,heavy/torrential rain,2003,2.0,1,55939,3641361
+2407,PHL,Philippines,Asia,heavy/torrential rain,2003,1.0,1,18572,1884559
+2412,USA,United States,North America,heavy/torrential rain,2004,1.0,2,67325,13943636
+2415,IRN,Iran,Asia,heavy/torrential rain,2004,1.0,7,135916,4196489
+2417,AUS,Australia,Oceania,monsoon,2004,2.0,1,220851,40663858
+2423,MOZ,Mozambique,Africa,heavy/torrential rain,2004,1.0,2,3863,626615
+2424,AUS,Australia,Oceania,heavy/torrential rain,2004,2.0,1,3124,651062
+2425,AGO,Angola,Africa,heavy/torrential rain,2004,1.0,2,18711,10122513
+2426,KAZ,Kazakhstan,Asia,dam/levee failure,2004,1.0,5,425258,12219133
+2428,GBR,United Kingdom,Europe,snowmelt/ice,2004,1.0,2,45101,4091592
+2430,NAM,Namibia,Africa,heavy/torrential rain,2004,2.0,6,504085,38395401
+2431,MDG,Madagascar,Africa,heavy/torrential rain,2004,1.0,1,46907,4923814
+2432,IRQ,Iraq,Asia,heavy/torrential rain,2004,1.0,10,299785,15236825
+2433,TUR,Türkiye,Asia,heavy/torrential rain,2004,1.0,8,48119,3083638
+2434,PHL,Philippines,Asia,heavy/torrential rain,2004,1.0,1,13312,1889819
+2437,IDN,Indonesia,Asia,heavy/torrential rain,2004,1.0,1,13387,1406194
+2440,BRA,Brazil,South America,heavy/torrential rain,2004,1.0,1,381131,16634470
+2441,AUS,Australia,Oceania,heavy/torrential rain,2004,1.0,1,163808,14104803
+2442,AUS,Australia,Oceania,heavy/torrential rain,2004,1.0,1,44631,4522714
+2443,BOL,Bolivia,South America,heavy/torrential rain,2004,1.0,3,116131,18154247
+2444,AUS,Australia,Oceania,tropical cyclone,2004,2.0,1,34421,6050132
+2448,MOZ,Mozambique,Africa,heavy/torrential rain,2004,1.0,2,8799,3731150
+2455,USA,United States,North America,heavy/torrential rain,2004,1.0,2,42630,35654902
+2458,AUS,Australia,Oceania,tropical cyclone,2004,1.0,1,15057,4643918
+2460,BIH,Bosnia and Herzegovina,Europe,heavy/torrential rain,2004,1.0,13,29807,6522993
+2461,AUS,Australia,Oceania,tropical cyclone,2004,1.0,1,38342,5404052
+2462,USA,United States,North America,snowmelt/ice,2004,2.0,2,625188,11907461
+2463,RUS,Russia,Europe,snowmelt/ice,2004,1.0,9,1537590,54033283
+2469,BIH,Bosnia and Herzegovina,Europe,heavy/torrential rain,2004,1.0,15,39629,9114629
+2471,RUS,Russia,Europe,snowmelt/ice,2004,1.0,4,793561,43046337
+2473,BGD,Bangladesh,Asia,heavy/torrential rain,2004,1.0,5,177809,5472737
+2476,USA,United States,North America,heavy/torrential rain,2004,1.0,2,51497,40057114
+2480,IDN,Indonesia,Asia,heavy/torrential rain,2004,1.0,3,22283,3784188
+2482,USA,United States,North America,heavy/torrential rain,2004,1.0,1,6160,3051310
+2491,USA,United States,North America,dam/levee failure,2004,1.0,1,33411,1581579
+2495,VEN,Venezuela,South America,heavy/torrential rain,2004,1.0,2,147598,4541348
+2498,USA,United States,North America,heavy/torrential rain,2004,2.0,1,17041,11790193
+2507,IND,India,Asia,monsoon,2004,2.0,6,1362413,24077905
+2510,NIC,Nicaragua,North America,heavy/torrential rain,2004,1.0,5,12963,4383793
+2514,PHL,Philippines,Asia,heavy/torrential rain,2004,1.0,1,9630,1893501
+2515,CHN,China,Asia,heavy/torrential rain,2004,1.0,1,5225,4188381
+2516,PHL,Philippines,Asia,tropical cyclone,2004,2.0,4,92437,3067466
+2519,NPL,Nepal,Asia,monsoon,2004,1.0,4,325340,14138933
+2522,CHN,China,Asia,heavy/torrential rain,2004,1.0,3,168947,2754696
+2527,CHN,China,Asia,heavy/torrential rain,2004,2.0,1,35060,1724146
+2539,PHL,Philippines,Asia,heavy/torrential rain,2004,1.0,1,24529,1878602
+2543,THA,Thailand,Asia,monsoon,2004,2.0,6,318147,8509174
+2554,PHL,Philippines,Asia,tropical cyclone,2004,2.0,2,21395,2086433
+2555,VNM,Vietnam,Asia,monsoon,2004,1.0,3,596218,5509159
+2565,USA,United States,North America,heavy/torrential rain,2004,1.0,1,7764,9168380
+2566,HTI,Haiti,North America,tropical cyclone,2004,1.0,7,150306,5108042
+2570,IND,India,Asia,heavy/torrential rain,2004,1.0,5,663652,17986381
+2576,TGO,Togo,Africa,heavy/torrential rain,2004,2.0,4,9914,3044118
+2584,USA,United States,North America,heavy/torrential rain,2004,1.0,2,32110,7401865
+2586,PRY,Paraguay,South America,heavy/torrential rain,2004,1.0,5,260749,27088438
+2587,PHL,Philippines,Asia,tropical cyclone,2004,1.0,1,16585,1886546
+2588,VEN,Venezuela,South America,heavy/torrential rain,2004,1.0,2,59309,2763184
+2589,PHL,Philippines,Asia,tropical cyclone,2004,1.0,1,29770,1873361
+2592,PHL,Philippines,Asia,heavy/torrential rain,2004,1.0,1,51840,1851291
+2596,ARG,Argentina,South America,heavy/torrential rain,2004,1.0,1,31012,6392341
+2597,USA,United States,North America,heavy/torrential rain,2004,1.0,1,269416,26564582
+2598,AUS,Australia,Oceania,heavy/torrential rain,2004,1.0,1,65453,3951078
+2599,IRN,Iran,Asia,heavy/torrential rain,2004,1.0,2,107142,11701269
+2600,MYS,Malaysia,Asia,monsoon,2004,2.0,3,12035,2461126
+2601,LKA,Sri Lanka,Asia,monsoon,2004,1.0,1,12962,809693
+2606,USA,United States,North America,heavy/torrential rain,2005,2.0,2,373302,50008385
+2612,IDN,Indonesia,Asia,heavy/torrential rain,2005,1.0,1,69133,1641472
+2613,GUY,Guyana,South America,heavy/torrential rain,2005,2.0,1,5009,471567
+2620,AGO,Angola,Africa,heavy/torrential rain,2005,1.0,5,76147,16701606
+2625,COL,Colombia,South America,heavy/torrential rain,2005,1.0,2,204883,7203581
+2626,GRC,Greece,Europe,heavy/torrential rain,2005,2.0,10,36027,2270227
+2627,IDN,Indonesia,Asia,heavy/torrential rain,2005,1.0,1,38766,1380815
+2629,KAZ,Kazakhstan,Asia,dam/levee failure,2005,1.0,4,365272,18828387
+2632,AFG,Afghanistan,Asia,heavy/torrential rain,2005,1.0,6,77539,13363788
+2633,MDG,Madagascar,Africa,heavy/torrential rain,2005,1.0,1,25733,2538958
+2634,DZA,Algeria,Africa,heavy/torrential rain,2005,1.0,2,44557,33206199
+2637,IRQ,Iraq,Asia,heavy/torrential rain,2005,1.0,9,215915,15320695
+2638,ZMB,Zambia,Africa,heavy/torrential rain,2005,1.0,7,88045,13966277
+2640,POL,Poland,Europe,snowmelt/ice,2005,1.0,17,354812,23453192
+2641,PAK,Pakistan,Asia,heavy/torrential rain,2005,1.0,2,211465,2772017
+2648,ROU,Romania,Europe,heavy/torrential rain,2005,2.0,9,42619,5716355
+2649,ETH,Ethiopia,Africa,heavy/torrential rain,2005,2.0,5,25120,13741991
+2650,GEO,Georgia,Asia,heavy/torrential rain,2005,1.0,8,1880125,73208289
+2657,BGD,Bangladesh,Asia,heavy/torrential rain,2005,1.0,2,95851,860908
+2668,CHN,China,Asia,heavy/torrential rain,2005,2.0,1,442774,8273346
+2675,PAK,Pakistan,Asia,snowmelt/ice,2005,2.0,3,68464,1768043
+2676,BGD,Bangladesh,Asia,monsoon,2005,1.0,5,44633,14419640
+2680,IND,India,Asia,monsoon,2005,2.0,2,17083,12499852
+2683,AUS,Australia,Oceania,heavy/torrential rain,2005,1.0,1,2810,717826
+2684,CHN,China,Asia,heavy/torrential rain,2005,1.0,1,305461,3888145
+2685,PRK,North Korea,Asia,monsoon,2005,1.0,2,1809,964294
+2686,IND,India,Asia,monsoon,2005,1.0,4,17476,16862864
+2688,CHN,China,Asia,heavy/torrential rain,2005,1.0,2,115596,13982109
+2689,PAK,Pakistan,Asia,monsoon,2005,1.0,6,254720,25995921
+2690,IND,India,Asia,monsoon,2005,1.0,6,435971,22389482
+2692,ROU,Romania,Europe,heavy/torrential rain,2005,2.0,6,15479,4105852
+2693,CHN,China,Asia,heavy/torrential rain,2005,1.0,1,28069,5234156
+2694,TWN,Taiwan,Asia,tropical cyclone,2005,1.0,2,11663,1409388
+2698,IND,India,Asia,monsoon,2005,1.0,1,6832,18300009
+2699,PHL,Philippines,Asia,monsoon,2005,1.0,1,5206,1897925
+2709,THA,Thailand,Asia,monsoon,2005,2.0,6,1008807,4437092
+2711,CHN,China,Asia,heavy/torrential rain,2005,1.0,2,121582,13033089
+2717,MEX,Mexico,North America,heavy/torrential rain,2005,1.0,7,33815,6066878
+2718,IND,India,Asia,heavy/torrential rain,2005,1.0,4,169998,12673302
+2719,USA,United States,North America,tropical cyclone,2005,2.0,1,66444,4597672
+2720,AUS,Australia,Oceania,heavy/torrential rain,2005,1.0,1,3563,650623
+2721,NGA,Nigeria,Africa,heavy/torrential rain,2005,1.0,4,75603,10015747
+2722,TWN,Taiwan,Asia,tropical cyclone,2005,1.0,2,41963,6850890
+2724,FRA,France,Europe,heavy/torrential rain,2005,1.0,4,5857,4953271
+2725,VNM,Vietnam,Asia,monsoon,2005,1.0,4,603644,8340665
+2726,CHN,China,Asia,tropical cyclone,2005,1.0,1,71484,4946307
+2728,IND,India,Asia,heavy/torrential rain,2005,1.0,2,198411,20241992
+2730,PHL,Philippines,Asia,monsoon,2005,1.0,1,11887,1891244
+2731,IND,India,Asia,monsoon,2005,1.0,5,281596,22804039
+2732,VNM,Vietnam,Asia,tropical cyclone,2005,1.0,2,61673,1526573
+2733,ROU,Romania,Europe,heavy/torrential rain,2005,1.0,5,16288,3456253
+2734,IND,India,Asia,heavy/torrential rain,2005,1.0,1,66387,4476858
+2735,USA,United States,North America,tropical cyclone,2005,1.0,1,106167,1668748
+2736,CHN,China,Asia,tropical cyclone,2005,2.0,6,276161,12125690
+2737,NPL,Nepal,Asia,monsoon,2005,1.0,4,106139,12737161
+2742,MRT,Mauritania,Africa,heavy/torrential rain,2005,2.0,4,4007,11101927
+2743,CHN,China,Asia,heavy/torrential rain,2005,1.0,1,5732,1081728
+2744,SLV,El Salvador,North America,tropical cyclone,2005,2.0,8,71341,7956522
+2747,BGD,Bangladesh,Asia,heavy/torrential rain,2005,1.0,5,347897,15071184
+2748,VNM,Vietnam,Asia,heavy/torrential rain,2005,1.0,2,65514,1428730
+2753,JAM,Jamaica,North America,tropical cyclone,2005,1.0,10,131012,11109066
+2754,IND,India,Asia,heavy/torrential rain,2005,1.0,2,41857,3124645
+2758,IND,India,Asia,monsoon,2005,1.0,1,69654,3636301
+2760,VNM,Vietnam,Asia,tropical cyclone,2005,1.0,4,48346,2856971
+2761,COL,Colombia,South America,heavy/torrential rain,2005,1.0,5,114456,6496370
+2768,THA,Thailand,Asia,monsoon,2005,2.0,4,20503,2452658
+2773,MWI,Malawi,Africa,heavy/torrential rain,2005,2.0,5,37309,11235371
+2776,USA,United States,North America,heavy/torrential rain,2005,1.0,1,119976,5197141
+2779,IDN,Indonesia,Asia,heavy/torrential rain,2006,1.0,1,20341,1399240
+2780,AUS,Australia,Oceania,tropical cyclone,2006,2.0,1,109754,25326896
+2782,GUY,Guyana,South America,heavy/torrential rain,2006,1.0,4,11693,4865345
+2784,GRC,Greece,Europe,snowmelt/ice,2006,1.0,10,44276,2261978
+2785,PHL,Philippines,Asia,heavy/torrential rain,2006,1.0,1,19472,1883659
+2786,BOL,Bolivia,South America,heavy/torrential rain,2006,1.0,8,537515,65957599
+2789,IDN,Indonesia,Asia,monsoon,2006,1.0,1,29814,1389767
+2798,MYS,Malaysia,Asia,heavy/torrential rain,2006,1.0,4,11857,2461304
+2802,ECU,Ecuador,South America,heavy/torrential rain,2006,1.0,5,26671,2886355
+2803,CHN,China,Asia,snowmelt/ice,2006,1.0,2,2801,11956429
+2815,AUS,Australia,Oceania,tropical cyclone,2006,2.0,1,57247,3567169
+2817,GRC,Greece,Europe,snowmelt/ice,2006,1.0,10,28159,2278095
+2818,USA,United States,North America,heavy/torrential rain,2006,1.0,1,38078,7064695
+2821,AUS,Australia,Oceania,tropical cyclone,2006,2.0,1,212069,21088200
+2823,COL,Colombia,South America,heavy/torrential rain,2006,1.0,5,161979,31698488
+2825,ZAF,South Africa,Africa,heavy/torrential rain,2006,1.0,1,11170,3400381
+2827,SVK,Slovakia,Europe,snowmelt/ice,2006,2.0,12,167608,12487246
+2829,USA,United States,North America,snowmelt/ice,2006,1.0,2,968222,11564427
+2832,SRB,Serbia,Europe,snowmelt/ice,2006,2.0,15,122089,9032169
+2834,USA,United States,North America,heavy/torrential rain,2006,1.0,1,45569,1740333
+2839,ROU,Romania,Europe,snowmelt/ice,2006,2.0,9,143516,9382209
+2841,CAN,Canada,North America,snowmelt/ice,2006,1.0,2,326127,12206522
+2851,RUS,Russia,Europe,snowmelt/ice,2006,1.0,4,1206295,46755711
+2852,CAN,Canada,North America,snowmelt/ice,2006,2.0,1,254589,7618035
+2859,MMR,Myanmar,Asia,tropical cyclone,2006,1.0,4,60964,4336737
+2867,THA,Thailand,Asia,monsoon,2006,2.0,5,88942,4448374
+2871,USA,United States,North America,heavy/torrential rain,2006,1.0,1,2922,9961812
+2879,IND,India,Asia,monsoon,2006,1.0,6,392723,16835092
+2890,IDN,Indonesia,Asia,heavy/torrential rain,2006,1.0,1,5850,931916
+2894,IND,India,Asia,monsoon,2006,1.0,5,199449,17427340
+2896,IDN,Indonesia,Asia,heavy/torrential rain,2006,1.0,1,19822,608741
+2900,CHN,China,Asia,heavy/torrential rain,2006,1.0,1,152976,4040630
+2911,IND,India,Asia,heavy/torrential rain,2006,1.0,2,118271,13014799
+2919,CHN,China,Asia,heavy/torrential rain,2006,1.0,2,251286,8464834
+2921,PHL,Philippines,Asia,tropical cyclone,2006,2.0,5,78786,9986462
+2923,RUS,Russia,Europe,heavy/torrential rain,2006,1.0,2,27146,13430367
+2924,CHN,China,Asia,monsoon,2006,1.0,1,43404,3212469
+2931,PAK,Pakistan,Asia,monsoon,2006,1.0,4,105147,5272706
+2935,IND,India,Asia,monsoon,2006,2.0,5,511655,33929073
+2940,IND,India,Asia,monsoon,2006,1.0,2,228291,14167998
+2947,BFA,Burkina Faso,Africa,heavy/torrential rain,2006,1.0,13,45760,70486336
+2948,VNM,Vietnam,Asia,heavy/torrential rain,2006,1.0,4,77709,3988053
+2949,KHM,Cambodia,Asia,monsoon,2006,1.0,4,685747,5419630
+2951,THA,Thailand,Asia,monsoon,2006,2.0,8,407327,9332969
+2952,UGA,Uganda,Africa,heavy/torrential rain,2006,1.0,8,15681,7525921
+2954,NPL,Nepal,Asia,monsoon,2006,2.0,4,113698,12729602
+2955,SOM,Somalia,Africa,monsoon,2006,1.0,2,2264,6012044
+2956,IND,India,Asia,monsoon,2006,1.0,4,75340,12767960
+2957,CHN,China,Asia,heavy/torrential rain,2006,1.0,1,8915,5469549
+2958,IND,India,Asia,monsoon,2006,1.0,4,50548,4757343
+2959,USA,United States,North America,tropical cyclone,2006,1.0,1,2356,1853849
+2961,BGD,Bangladesh,Asia,monsoon,2006,1.0,5,323566,17372597
+2963,MEX,Mexico,North America,monsoon,2006,1.0,1,17366,761451
+3002,PHL,Philippines,Asia,heavy/torrential rain,2006,1.0,5,247080,6059320
+3007,PER,Peru,South America,heavy/torrential rain,2006,1.0,4,35548,28036413
+3014,PHL,Philippines,Asia,heavy/torrential rain,2007,1.0,1,18967,1884164
+3016,LKA,Sri Lanka,Asia,monsoon,2007,1.0,1,1955,820700
+3019,BOL,Bolivia,South America,heavy/torrential rain,2007,1.5,5,528978,34807934
+3055,AFG,Afghanistan,Asia,heavy/torrential rain,2007,1.0,5,48069,3423736
+3061,AFG,Afghanistan,Asia,heavy/torrential rain,2007,1.0,6,36956,2384029
+3065,IDN,Indonesia,Asia,heavy/torrential rain,2007,1.0,1,52714,3344510
+3067,LKA,Sri Lanka,Asia,heavy/torrential rain,2007,1.0,1,3288,819367
+3068,MMR,Myanmar,Asia,heavy/torrential rain,2007,1.0,2,35953,1722525
+3070,USA,United States,North America,heavy/torrential rain,2007,1.0,2,185876,62394879
+3071,URY,Uruguay,South America,heavy/torrential rain,2007,1.5,3,139742,6772422
+3073,THA,Thailand,Asia,heavy/torrential rain,2007,1.0,4,71427,3949504
+3075,RUS,Russia,Europe,snowmelt/ice,2007,1.0,1,1371038,39527076
+3076,RUS,Russia,Europe,snowmelt/ice,2007,1.0,4,1595920,46885776
+3078,KEN,Kenya,Africa,heavy/torrential rain,2007,1.0,3,8342,5049072
+3079,CHN,China,Asia,heavy/torrential rain,2007,1.0,1,3747,4189859
+3080,COL,Colombia,South America,heavy/torrential rain,2007,1.0,1,48475,1671878
+3081,IDN,Indonesia,Asia,heavy/torrential rain,2007,1.0,3,48602,2820103
+3083,USA,United States,North America,heavy/torrential rain,2007,1.0,3,22359,45180684
+3084,CHN,China,Asia,heavy/torrential rain,2007,1.0,1,2055,4191551
+3085,BGR,Bulgaria,Europe,heavy/torrential rain,2007,1.0,11,12944,4882766
+3089,DOM,Dominican Republic,North America,heavy/torrential rain,2007,1.0,2,1869,611617
+3092,CAN,Canada,North America,snowmelt/ice,2007,1.5,2,48175,9056429
+3094,CHN,China,Asia,heavy/torrential rain,2007,1.5,4,302303,22004704
+3095,AUS,Australia,Oceania,heavy/torrential rain,2007,1.5,1,9808,2843279
+3097,BGD,Bangladesh,Asia,monsoon,2007,1.0,5,380912,6068495
+3098,ZAF,South Africa,Africa,heavy/torrential rain,2007,1.5,1,5468,1651309
+3100,NPL,Nepal,Asia,monsoon,2007,1.0,4,7704,12835596
+3101,PAK,Pakistan,Asia,heavy/torrential rain,2007,1.0,3,1988,454799
+3103,IDN,Indonesia,Asia,heavy/torrential rain,2007,1.0,1,14931,922835
+3104,IND,India,Asia,monsoon,2007,1.0,4,350170,3332756
+3107,IND,India,Asia,monsoon,2007,1.0,1,8773,16377756
+3109,AFG,Afghanistan,Asia,heavy/torrential rain,2007,1.0,7,40597,6257158
+3112,PAK,Pakistan,Asia,tropical cyclone,2007,1.0,3,111751,10774893
+3113,USA,United States,North America,heavy/torrential rain,2007,1.5,3,102988,56435345
+3114,AUS,Australia,Oceania,heavy/torrential rain,2007,1.5,1,19795,8638373
+3116,PAK,Pakistan,Asia,heavy/torrential rain,2007,1.0,3,24438,1812069
+3118,IND,India,Asia,monsoon,2007,1.0,2,153728,14146449
+3120,IND,India,Asia,monsoon,2007,1.0,5,36959,30492309
+3122,IND,India,Asia,monsoon,2007,1.5,5,970274,16656515
+3123,SDN,Sudan,Africa,heavy/torrential rain,2007,1.0,10,144502,49839645
+3125,MMR,Myanmar,Asia,monsoon,2007,1.0,4,150099,5536581
+3127,NZL,New Zealand,Oceania,heavy/torrential rain,2007,1.5,1,1620,890612
+3128,IND,India,Asia,monsoon,2007,1.0,6,1170686,15352027
+3132,CHN,China,Asia,heavy/torrential rain,2007,1.0,4,136103,39574728
+3134,CHN,China,Asia,heavy/torrential rain,2007,1.0,5,118397,10781084
+3136,BGD,Bangladesh,Asia,monsoon,2007,1.0,6,1429370,17856389
+3137,GBR,United Kingdom,Europe,heavy/torrential rain,2007,1.5,2,3001,4133692
+3141,IDN,Indonesia,Asia,heavy/torrential rain,2007,1.0,1,10837,926929
+3143,NPL,Nepal,Asia,monsoon,2007,1.0,4,446200,12397100
+3144,ZAF,South Africa,Africa,heavy/torrential rain,2007,1.0,1,3798,1652979
+3146,ETH,Ethiopia,Africa,heavy/torrential rain,2007,1.0,8,103495,29312035
+3149,VNM,Vietnam,Asia,heavy/torrential rain,2007,1.5,4,3056,3654571
+3150,IND,India,Asia,monsoon,2007,1.0,2,168789,5528979
+3151,NGA,Nigeria,Africa,heavy/torrential rain,2007,1.0,7,75891,17829225
+3160,IND,India,Asia,monsoon,2007,1.0,2,48787,13084283
+3161,CHN,China,Asia,heavy/torrential rain,2007,1.0,1,56193,6410835
+3162,PAK,Pakistan,Asia,monsoon,2007,1.0,2,34092,9638691
+3164,IND,India,Asia,monsoon,2007,1.0,5,129885,23345224
+3165,PAK,Pakistan,Asia,heavy/torrential rain,2007,1.0,3,3727,85346
+3166,GHA,Ghana,Africa,heavy/torrential rain,2007,1.5,11,125813,48451891
+3167,TCD,Chad,Africa,heavy/torrential rain,2007,1.0,3,1852,5950388
+3168,KHM,Cambodia,Asia,monsoon,2007,1.5,4,51746,4495786
+3169,MMR,Myanmar,Asia,monsoon,2007,1.0,4,245833,5439774
+3170,UGA,Uganda,Africa,heavy/torrential rain,2007,1.5,8,48016,11103529
+3171,USA,United States,North America,heavy/torrential rain,2007,1.5,3,62922,72196634
+3179,TCD,Chad,Africa,heavy/torrential rain,2007,1.0,4,34331,23922872
+3180,SEN,Senegal,Africa,heavy/torrential rain,2007,1.0,5,9828,13878689
+3184,NIC,Nicaragua,North America,tropical cyclone,2007,1.0,5,38209,7152692
+3188,THA,Thailand,Asia,monsoon,2007,1.0,8,366302,10933168
+3191,IND,India,Asia,monsoon,2007,1.0,1,62704,10649208
+3193,SVN,Slovenia,Europe,heavy/torrential rain,2007,1.0,12,5247,3591726
+3195,IND,India,Asia,heavy/torrential rain,2007,1.0,2,172249,5525519
+3197,DZA,Algeria,Africa,heavy/torrential rain,2007,1.0,3,12311,5933728
+3198,BRA,Brazil,South America,heavy/torrential rain,2007,1.0,3,82428,5583450
+3199,MEX,Mexico,North America,tropical cyclone,2007,1.0,1,13701,3351044
+3205,CRI,Costa Rica,North America,heavy/torrential rain,2007,1.0,8,48251,6308551
+3208,IND,India,Asia,heavy/torrential rain,2007,1.5,4,221761,3807058
+3210,VNM,Vietnam,Asia,heavy/torrential rain,2007,1.0,3,475181,5630196
+3212,COL,Colombia,South America,heavy/torrential rain,2007,1.0,5,113916,6496910
+3216,PHL,Philippines,Asia,heavy/torrential rain,2007,1.0,1,7937,1895194
+3217,IND,India,Asia,heavy/torrential rain,2007,1.0,1,46524,7574148
+3218,DOM,Dominican Republic,North America,tropical cyclone,2007,1.0,6,66921,2404925
+3219,VNM,Vietnam,Asia,heavy/torrential rain,2007,1.0,4,91372,3566255
+3220,MEX,Mexico,North America,heavy/torrential rain,2007,1.5,5,76409,5824804
+3221,DZA,Algeria,Africa,heavy/torrential rain,2007,1.0,3,21958,9467662
+3226,BGD,Bangladesh,Asia,tropical cyclone,2007,1.0,3,256072,4571833
+3235,KEN,Kenya,Africa,heavy/torrential rain,2007,1.0,3,14669,5042745
+3237,AUS,Australia,Oceania,heavy/torrential rain,2007,1.0,1,7210,18265357
+3239,DOM,Dominican Republic,North America,tropical cyclone,2007,1.0,2,5355,608131
+3242,MOZ,Mozambique,Africa,heavy/torrential rain,2007,1.0,5,27816,15805222
+3243,LKA,Sri Lanka,Asia,monsoon,2007,1.0,1,8407,814248
+3246,BOL,Bolivia,South America,heavy/torrential rain,2007,1.0,6,65947,38370112
+3247,AUS,Australia,Oceania,heavy/torrential rain,2007,1.0,1,13357,16455898
+3249,IDN,Indonesia,Asia,heavy/torrential rain,2007,1.5,1,1270,1418311
+3251,IDN,Indonesia,Asia,heavy/torrential rain,2008,1.0,1,30024,1389557
+3252,AUS,Australia,Oceania,heavy/torrential rain,2008,1.5,1,5042,9241393
+3254,LKA,Sri Lanka,Asia,heavy/torrential rain,2008,1.0,1,6207,816448
+3256,BRA,Brazil,South America,heavy/torrential rain,2008,1.0,1,29101,5314618
+3257,AUS,Australia,Oceania,heavy/torrential rain,2008,2.0,1,156857,30395931
+3259,GBR,United Kingdom,Europe,heavy/torrential rain,2008,2.0,1,64481,4072212
+3263,ECU,Ecuador,South America,heavy/torrential rain,2008,2.0,6,122193,30859567
+3267,PER,Peru,South America,heavy/torrential rain,2008,1.0,7,617907,50315969
+3268,USA,United States,North America,snowmelt/ice,2008,1.5,2,29872,23704138
+3270,AUS,Australia,Oceania,heavy/torrential rain,2008,2.0,1,14945,3040868
+3271,IDN,Indonesia,Asia,heavy/torrential rain,2008,1.0,1,24744,1394837
+3272,ZMB,Zambia,Africa,heavy/torrential rain,2008,1.0,7,508527,33012137
+3273,PHL,Philippines,Asia,heavy/torrential rain,2008,1.0,1,14566,1888565
+3274,MDG,Madagascar,Africa,tropical cyclone,2008,1.0,1,40151,4930570
+3280,IDN,Indonesia,Asia,heavy/torrential rain,2008,1.0,1,31013,1388568
+3282,CHN,China,Asia,snowmelt/ice,2008,1.5,1,44351,5246389
+3285,USA,United States,North America,snowmelt/ice,2008,1.5,2,578230,69913586
+3287,KEN,Kenya,Africa,heavy/torrential rain,2008,1.0,3,1756,4220074
+3291,BRA,Brazil,South America,heavy/torrential rain,2008,1.0,1,122476,22852123
+3294,TZA,Tanzania,Africa,heavy/torrential rain,2008,1.0,1,40015,2515725
+3297,AUS,Australia,Oceania,heavy/torrential rain,2008,1.0,1,4085,2849002
+3298,CAN,Canada,North America,snowmelt/ice,2008,1.0,1,52050,7820574
+3300,USA,United States,North America,snowmelt/ice,2008,1.5,2,28470,4974906
+3301,CHN,China,Asia,heavy/torrential rain,2008,1.0,1,10921,7711435
+3302,MMR,Myanmar,Asia,tropical cyclone,2008,1.5,6,168986,7565648
+3305,PHL,Philippines,Asia,tropical cyclone,2008,1.0,1,8352,1894779
+3306,RUS,Russia,Europe,snowmelt/ice,2008,1.0,1,1446627,44645283
+3311,COL,Colombia,South America,heavy/torrential rain,2008,1.0,2,18506,4523140
+3312,IND,India,Asia,heavy/torrential rain,2008,1.0,5,32672,5937606
+3323,ZAF,South Africa,Africa,heavy/torrential rain,2008,1.5,3,7873,1975409
+3325,CHN,China,Asia,tropical cyclone,2008,1.5,2,19980,6622620
+3327,IND,India,Asia,monsoon,2008,1.5,6,270387,22555066
+3331,MEX,Mexico,North America,heavy/torrential rain,2008,1.5,3,1008,5945031
+3332,DZA,Algeria,Africa,heavy/torrential rain,2008,1.0,1,25118,5190231
+3336,MEX,Mexico,North America,tropical cyclone,2008,2.0,2,28571,16618702
+3338,IND,India,Asia,monsoon,2008,2.0,5,307794,15260111
+3339,PHL,Philippines,Asia,tropical cyclone,2008,2.0,2,4486,2103342
+3340,USA,United States,North America,heavy/torrential rain,2008,2.0,2,76162,13315225
+3345,CHN,China,Asia,tropical cyclone,2008,2.0,1,166699,25198843
+3348,TCD,Chad,Africa,heavy/torrential rain,2008,1.0,4,4957,17361371
+3356,IND,India,Asia,monsoon,2008,1.5,1,6491,11314184
+3359,PAK,Pakistan,Asia,monsoon,2008,1.5,4,35725,12087177
+3360,THA,Thailand,Asia,tropical cyclone,2008,2.0,6,82442,8628989
+3365,NPL,Nepal,Asia,monsoon,2008,2.0,5,556087,13908186
+3366,USA,United States,North America,tropical cyclone,2008,2.0,1,81696,5372091
+3367,ETH,Ethiopia,Africa,monsoon,2008,1.5,2,4250,7081566
+3368,TCD,Chad,Africa,monsoon,2008,1.5,4,1074,11870745
+3370,USA,United States,North America,tropical cyclone,2008,1.5,1,19417,9154674
+3371,BGD,Bangladesh,Asia,monsoon,2008,1.5,5,650662,14837770
+3372,IND,India,Asia,monsoon,2008,1.5,6,302186,5497842
+3382,IND,India,Asia,dam/levee failure,2008,2.0,4,340200,26791062
+3383,NPL,Nepal,Asia,monsoon,2008,2.0,5,268762,23003933
+3384,THA,Thailand,Asia,monsoon,2008,1.5,6,131966,6492680
+3404,ETH,Ethiopia,Africa,heavy/torrential rain,2008,1.0,3,1665,3591270
+3405,ZAF,South Africa,Africa,heavy/torrential rain,2008,1.0,1,1096,2218332
+3413,LKA,Sri Lanka,Asia,tropical cyclone,2008,2.0,1,10918,811737
+3421,GBR,United Kingdom,Europe,heavy/torrential rain,2008,1.0,3,80769,7991978
+3422,COL,Colombia,South America,heavy/torrential rain,2008,1.5,3,5510,3894015
+3425,IDN,Indonesia,Asia,heavy/torrential rain,2008,1.0,1,1668,3053460
+3426,MOZ,Mozambique,Africa,heavy/torrential rain,2008,1.0,4,13780,6778749
+3427,PHL,Philippines,Asia,heavy/torrential rain,2008,1.0,1,33955,1869176
+3436,BRA,Brazil,South America,heavy/torrential rain,2009,1.0,1,107382,26378947
+3437,PHL,Philippines,Asia,heavy/torrential rain,2009,1.0,1,18880,1884251
+3441,MDG,Madagascar,Africa,heavy/torrential rain,2009,1.0,1,21336,5211574
+3444,PHL,Philippines,Asia,heavy/torrential rain,2009,1.0,1,8725,1894406
+3445,MAR,Morocco,Africa,heavy/torrential rain,2009,2.0,3,31573,9199783
+3446,DOM,Dominican Republic,North America,heavy/torrential rain,2009,1.5,2,4836,608650
+3448,ARG,Argentina,South America,snowmelt/ice,2009,1.5,6,153063,30865060
+3452,COL,Colombia,South America,heavy/torrential rain,2009,1.5,4,41886,3747643
+3454,AGO,Angola,Africa,heavy/torrential rain,2009,1.0,1,12964,5086290
+3457,BOL,Bolivia,South America,heavy/torrential rain,2009,1.0,5,769845,34567067
+3462,AGO,Angola,Africa,heavy/torrential rain,2009,1.0,2,15708,8639654
+3464,USA,United States,North America,heavy/torrential rain,2009,1.0,2,228447,12304154
+3465,IDN,Indonesia,Asia,snowmelt/ice,2009,2.0,1,11081,3876975
+3467,ZMB,Zambia,Africa,dam/levee failure,2009,1.0,8,366144,42611757
+3474,USA,United States,North America,heavy/torrential rain,2009,1.0,1,20642,4559142
+3476,USA,United States,North America,heavy/torrential rain,2009,2.0,2,781088,21968336
+3485,BGD,Bangladesh,Asia,heavy/torrential rain,2009,1.5,2,36725,3129777
+3490,GTM,Guatemala,North America,heavy/torrential rain,2009,1.0,8,36576,7279810
+3493,BWA,Botswana,Africa,heavy/torrential rain,2009,1.5,6,126082,22654608
+3494,VNM,Vietnam,Asia,heavy/torrential rain,2009,1.0,2,42483,3261518
+3495,BGD,Bangladesh,Asia,heavy/torrential rain,2009,1.0,4,47554,15371527
+3496,IND,India,Asia,heavy/torrential rain,2009,1.0,4,41411,3641515
+3518,PHL,Philippines,Asia,heavy/torrential rain,2009,1.5,1,8713,1894418
+3530,IND,India,Asia,monsoon,2009,1.0,5,136216,5663812
+3534,MRT,Mauritania,Africa,heavy/torrential rain,2009,1.0,18,32120,130376548
+3536,TUR,Türkiye,Asia,heavy/torrential rain,2009,2.0,17,11912,5851041
+3543,MEX,Mexico,North America,heavy/torrential rain,2009,2.0,1,2518,1057964
+3544,USA,United States,North America,heavy/torrential rain,2009,1.5,1,93873,15743564
+3551,IND,India,Asia,heavy/torrential rain,2009,2.0,1,119091,15236477
+3552,PHL,Philippines,Asia,tropical cyclone,2009,2.0,1,28707,1874424
+3553,NPL,Nepal,Asia,heavy/torrential rain,2009,2.0,6,122424,16545970
+3555,NGA,Nigeria,Africa,heavy/torrential rain,2009,1.0,4,7456,4568214
+3559,PRY,Paraguay,South America,heavy/torrential rain,2009,1.0,5,60915,24427785
+3567,USA,United States,North America,tropical cyclone,2009,1.0,1,88530,21190429
+3572,ARG,Argentina,South America,heavy/torrential rain,2009,1.0,3,132386,21829342
+3577,URY,Uruguay,South America,heavy/torrential rain,2009,1.5,3,94940,4984318
+3590,AUS,Australia,Oceania,tropical cyclone,2010,1.5,1,84173,15179514
+3591,ALB,Albania,Europe,heavy/torrential rain,2010,1.5,10,37422,3171179
+3602,MEX,Mexico,North America,heavy/torrential rain,2010,1.0,1,22360,3942364
+3607,BGR,Bulgaria,Europe,heavy/torrential rain,2010,1.0,17,48728,6612093
+3615,AUS,Australia,Oceania,heavy/torrential rain,2010,2.0,1,341124,22754985
+3616,ZMB,Zambia,Africa,heavy/torrential rain,2010,1.0,6,266123,12885444
+3622,USA,United States,North America,heavy/torrential rain,2010,1.0,1,4610,2780810
+3625,USA,United States,North America,dam/levee failure,2010,1.0,2,206571,64737603
+3629,USA,United States,North America,heavy/torrential rain,2010,2.0,2,36816,7347482
+3630,LVA,Latvia,Europe,snowmelt/ice,2010,1.0,6,37951,9251464
+3633,BGD,Bangladesh,Asia,heavy/torrential rain,2010,1.0,2,31612,3134890
+3635,SRB,Serbia,Europe,heavy/torrential rain,2010,1.0,3,8228,2582384
+3636,IND,India,Asia,heavy/torrential rain,2010,2.0,4,182912,1440802
+3637,CUB,Cuba,North America,heavy/torrential rain,2010,1.0,1,12222,1583521
+3639,NAM,Namibia,Africa,heavy/torrential rain,2010,1.0,5,57318,6661180
+3640,IDN,Indonesia,Asia,heavy/torrential rain,2010,1.0,1,104743,2984128
+3643,AFG,Afghanistan,Asia,heavy/torrential rain,2010,1.0,4,20614,9220140
+3648,CZE,Czechia,Europe,heavy/torrential rain,2010,2.0,12,19992,12509826
+3650,IND,India,Asia,monsoon,2010,1.5,4,89756,1853788
+3651,CHN,China,Asia,monsoon,2010,1.5,2,282708,6363442
+3652,IND,India,Asia,heavy/torrential rain,2010,1.0,1,12262,11308413
+3653,GTM,Guatemala,North America,tropical cyclone,2010,2.0,8,15828,6952973
+3654,NZL,New Zealand,Oceania,heavy/torrential rain,2010,2.0,1,16882,937781
+3655,CAN,Canada,North America,heavy/torrential rain,2010,1.0,2,24067,12508582
+3656,PHL,Philippines,Asia,heavy/torrential rain,2010,1.0,1,11291,1891840
+3657,HUN,Hungary,Europe,heavy/torrential rain,2010,1.0,13,53730,15755254
+3658,PAK,Pakistan,Asia,tropical cyclone,2010,1.0,2,10405,9165212
+3659,USA,United States,North America,heavy/torrential rain,2010,2.0,1,3409,11880573
+3661,FRA,France,Europe,heavy/torrential rain,2010,2.0,2,3992,3059086
+3662,MMR,Myanmar,Asia,monsoon,2010,1.0,3,101932,4559997
+3663,GHA,Ghana,Africa,heavy/torrential rain,2010,1.0,3,4685,7142905
+3665,BIH,Bosnia and Herzegovina,Europe,heavy/torrential rain,2010,1.0,10,4554,3204047
+3667,BRA,Brazil,South America,heavy/torrential rain,2010,2.0,1,52401,8473241
+3668,TWN,Taiwan,Asia,heavy/torrential rain,2010,1.0,1,2189,202508
+3670,DOM,Dominican Republic,North America,heavy/torrential rain,2010,1.0,2,2327,611159
+3671,MEX,Mexico,North America,tropical cyclone,2010,2.0,2,15816,15826859
+3673,CAN,Canada,North America,heavy/torrential rain,2010,1.5,2,54264,15274855
+3674,IND,India,Asia,monsoon,2010,1.0,5,148206,22937429
+3676,CHN,China,Asia,heavy/torrential rain,2010,1.0,2,45785,20482986
+3678,CHN,China,Asia,heavy/torrential rain,2010,1.0,1,74254,12533073
+3679,BGD,Bangladesh,Asia,monsoon,2010,1.0,5,233007,19052752
+3681,CHN,China,Asia,heavy/torrential rain,2010,1.5,1,89880,8356951
+3688,CHN,China,Asia,tropical cyclone,2010,1.5,4,6141,3280194
+3689,USA,United States,North America,dam/levee failure,2010,1.0,2,33420,45024314
+3692,CHN,China,Asia,monsoon,2010,2.0,1,220372,25796173
+3696,PAK,Pakistan,Asia,monsoon,2010,2.0,5,189227,4799246
+3698,DEU,Germany,Europe,heavy/torrential rain,2010,1.5,4,7987,5707414
+3707,MEX,Mexico,North America,tropical cyclone,2010,2.0,5,103910,6474495
+3713,IND,India,Asia,heavy/torrential rain,2010,1.5,4,161689,1781855
+3714,TCD,Chad,Africa,heavy/torrential rain,2010,1.5,7,63011,27059803
+3716,BGD,Bangladesh,Asia,monsoon,2010,1.5,5,607517,18042516
+3717,IND,India,Asia,monsoon,2010,1.5,4,235733,12607567
+3721,MEX,Mexico,North America,tropical cyclone,2010,2.0,8,76842,7951021
+3722,USA,United States,North America,heavy/torrential rain,2010,2.0,1,32344,11774890
+3723,THA,Thailand,Asia,heavy/torrential rain,2010,1.5,8,70336,5528059
+3726,IDN,Indonesia,Asia,heavy/torrential rain,2010,1.5,2,1395,3565505
+3732,BGD,Bangladesh,Asia,tropical cyclone,2010,1.5,6,528885,18756874
+3734,AUS,Australia,Oceania,heavy/torrential rain,2010,1.0,1,29016,15960245
+3737,THA,Thailand,Asia,heavy/torrential rain,2010,2.0,3,230955,4203664
+3741,TCD,Chad,Africa,heavy/torrential rain,2010,1.5,4,48267,3503817
+3747,GHA,Ghana,Africa,heavy/torrential rain,2010,1.5,3,40806,2952320
+3750,COL,Colombia,South America,heavy/torrential rain,2010,1.5,7,192300,52514681
+3752,AUS,Australia,Oceania,heavy/torrential rain,2010,2.0,1,259868,32149249
+3754,VEN,Venezuela,South America,heavy/torrential rain,2010,1.5,2,52664,6317160
+3756,GRC,Greece,Europe,heavy/torrential rain,2010,1.0,10,35552,2270702
+3765,PHL,Philippines,Asia,heavy/torrential rain,2011,2.0,1,12034,1891097
+3775,BOL,Bolivia,South America,heavy/torrential rain,2011,1.0,5,406959,34929921
+3776,LKA,Sri Lanka,Asia,heavy/torrential rain,2011,1.5,1,13135,809520
+3777,PHL,Philippines,Asia,heavy/torrential rain,2011,1.5,1,7832,1895299
+3778,LSO,Lesotho,Africa,heavy/torrential rain,2011,1.0,2,3755,1074900
+3782,BOL,Bolivia,South America,heavy/torrential rain,2011,1.5,2,10779,18259599
+3786,AUS,Australia,Oceania,monsoon,2011,1.0,1,266560,18287081
+3787,JPN,Japan,Asia,other,2011,2.0,1,6104,1691685
+3793,AUS,Australia,Oceania,heavy/torrential rain,2011,2.0,1,3598,650588
+3795,THA,Thailand,Asia,heavy/torrential rain,2011,2.0,4,21632,2451529
+3799,USA,United States,North America,snowmelt/ice,2010,2.0,2,2390589,19313370
+3801,KAZ,Kazakhstan,Asia,snowmelt/ice,2011,1.5,2,506561,17875718
+3810,BRA,Brazil,South America,heavy/torrential rain,2011,1.5,1,38694,11799847
+3812,CAN,Canada,North America,heavy/torrential rain,2011,2.0,2,9119,867895
+3815,USA,United States,North America,dam/levee failure,2011,1.5,2,139239,26018733
+3820,PHL,Philippines,Asia,heavy/torrential rain,2011,1.5,1,15182,1887949
+3843,BGD,Bangladesh,Asia,monsoon,2011,1.5,2,72410,3094092
+3846,BRA,Brazil,South America,heavy/torrential rain,2011,1.5,3,60682,8481064
+3850,THA,Thailand,Asia,tropical cyclone,2011,2.0,4,503123,5340056
+3853,KHM,Cambodia,Asia,tropical cyclone,2011,2.0,3,502937,2995777
+3854,IND,India,Asia,monsoon,2011,2.0,4,350278,12493022
+3856,IND,India,Asia,monsoon,2011,1.5,4,134982,1808562
+3857,PAK,Pakistan,Asia,monsoon,2011,1.5,2,492073,7386159
+3861,USA,United States,North America,tropical cyclone,2011,2.0,2,34086,12319413
+3863,UGA,Uganda,Africa,heavy/torrential rain,2011,1.5,8,10633,7530969
+3864,IND,India,Asia,monsoon,2011,1.5,1,21375,4521870
+3866,IND,India,Asia,monsoon,2011,1.5,2,158893,5538875
+3867,PHL,Philippines,Asia,tropical cyclone,2011,2.0,1,12746,1890385
+3868,CHN,China,Asia,tropical cyclone,2011,1.5,2,7413,2820814
+3870,TUR,Türkiye,Asia,heavy/torrential rain,2011,1.0,7,10492,3807161
+3871,MEX,Mexico,North America,tropical cyclone,2011,2.0,8,130174,10342769
+3872,GHA,Ghana,Africa,heavy/torrential rain,2011,1.0,2,1420,1037649
+3875,UGA,Uganda,Africa,heavy/torrential rain,2011,1.5,8,28685,7930173
+3876,COL,Colombia,South America,heavy/torrential rain,2011,2.0,2,102027,5240889
+3878,IDN,Indonesia,Asia,heavy/torrential rain,2011,1.0,1,10325,1944565
+3879,AUS,Australia,Oceania,heavy/torrential rain,2011,1.0,1,322526,3694005
+3880,ZAF,South Africa,Africa,heavy/torrential rain,2011,1.5,3,7230,1976052
+3881,KEN,Kenya,Africa,heavy/torrential rain,2011,1.5,5,22436,5127048
+3884,PHL,Philippines,Asia,tropical cyclone,2011,2.0,1,41197,1861934
+3888,IDN,Indonesia,Asia,heavy/torrential rain,2011,1.0,1,51155,1368426
+3889,THA,Thailand,Asia,heavy/torrential rain,2012,1.0,4,39544,2433617
+3890,BRA,Brazil,South America,heavy/torrential rain,2012,1.0,1,54038,12241573
+3892,MOZ,Mozambique,Africa,tropical cyclone,2012,1.5,7,51623,14414697
+3894,AUS,Australia,Oceania,monsoon,2012,2.0,1,579673,30849757
+3895,IDN,Indonesia,Asia,heavy/torrential rain,2012,1.5,1,9322,1410259
+3896,BGR,Bulgaria,Europe,dam/levee failure,2012,1.5,10,3097,4892613
+3899,IDN,Indonesia,Asia,heavy/torrential rain,2012,1.0,1,46727,1372854
+3900,PHL,Philippines,Asia,heavy/torrential rain,2012,1.0,1,26300,1876831
+3901,NGA,Nigeria,Africa,heavy/torrential rain,2012,1.0,3,12616,6014263
+3902,IDN,Indonesia,Asia,heavy/torrential rain,2012,1.0,1,21489,5319232
+3904,TUN,Tunisia,Africa,heavy/torrential rain,2012,1.5,3,28658,8569705
+3906,PSE,Palestine,Asia,heavy/torrential rain,2012,1.0,7,33722,3098035
+3910,ECU,Ecuador,South America,heavy/torrential rain,2012,1.5,5,71779,29405843
+3914,PHL,Philippines,Asia,heavy/torrential rain,2012,1.0,1,5419,1897712
+3915,HTI,Haiti,North America,heavy/torrential rain,2012,1.5,2,3329,610157
+3916,RUS,Russia,Europe,snowmelt/ice,2012,1.0,7,848548,60147239
+3917,KEN,Kenya,Africa,heavy/torrential rain,2012,1.0,7,47285,12001446
+3919,PRY,Paraguay,South America,heavy/torrential rain,2012,1.5,4,47840,17024646
+3925,BRA,Brazil,South America,heavy/torrential rain,2012,2.0,7,124898,56392923
+3931,RUS,Russia,Europe,heavy/torrential rain,2012,1.5,1,475337,15324777
+3948,USA,United States,North America,heavy/torrential rain,2012,1.5,2,16012,8420767
+3960,IND,India,Asia,monsoon,2012,1.0,1,2433,7096187
+3962,GBR,United Kingdom,Europe,heavy/torrential rain,2012,1.0,2,13168,4123525
+3963,CHN,China,Asia,dam/levee failure,2012,2.0,1,12346,570236
+3965,CHN,China,Asia,monsoon,2012,1.0,1,42764,5435700
+3969,JPN,Japan,Asia,heavy/torrential rain,2012,1.5,1,3735,1694054
+3971,SEN,Senegal,Africa,heavy/torrential rain,2012,1.5,8,2383,7275001
+3974,PAK,Pakistan,Asia,monsoon,2012,1.5,4,19940,5155527
+3975,CHN,China,Asia,heavy/torrential rain,2012,1.5,1,22659,5967676
+3976,NGA,Nigeria,Africa,heavy/torrential rain,2012,1.5,3,113480,5913399
+3977,USA,United States,North America,tropical cyclone,2012,1.5,1,58441,10069945
+3979,PRK,North Korea,Asia,tropical cyclone,2012,1.5,2,9102,1042973
+3980,UGA,Uganda,Africa,heavy/torrential rain,2012,1.0,8,10837,9083743
+3981,KEN,Kenya,Africa,heavy/torrential rain,2012,1.0,8,18981,7783790
+3982,GMB,Gambia,Africa,heavy/torrential rain,2012,1.0,7,26060,6415158
+3983,IND,India,Asia,heavy/torrential rain,2012,2.0,5,397372,22688263
+3984,PAK,Pakistan,Asia,monsoon,2012,1.5,2,245038,8453258
+3985,THA,Thailand,Asia,monsoon,2012,1.0,6,322524,3196931
+3991,SSD,South Sudan,Africa,heavy/torrential rain,2012,1.0,8,27169,23678035
+3994,NER,Niger,Africa,heavy/torrential rain,2012,1.0,5,21894,18133040
+3995,TCD,Chad,Africa,heavy/torrential rain,2012,1.0,4,120975,10408611
+4001,IND,India,Asia,tropical cyclone,2012,2.0,1,30320,3675635
+4005,PHL,Philippines,Asia,tropical cyclone,2012,2.0,1,7381,1895750
+4006,TUR,Türkiye,Asia,heavy/torrential rain,2012,1.0,7,21659,3110098
+4007,ARG,Argentina,South America,heavy/torrential rain,2012,1.5,5,78037,37994532
+4009,GBR,United Kingdom,Europe,heavy/torrential rain,2012,1.0,1,261493,3875200
+4013,IDN,Indonesia,Asia,heavy/torrential rain,2013,1.0,1,6572,931194
+4016,PHL,Philippines,Asia,heavy/torrential rain,2013,1.0,1,6343,1896788
+4017,PER,Peru,South America,heavy/torrential rain,2013,1.5,4,5879,29570506
+4019,PSE,Palestine,Asia,heavy/torrential rain,2013,1.5,8,20259,6897389
+4020,IDN,Indonesia,Asia,monsoon,2013,2.0,1,5241,1414340
+4022,KEN,Kenya,Africa,heavy/torrential rain,2013,1.0,9,37022,16180251
+4023,MOZ,Mozambique,Africa,heavy/torrential rain,2013,1.5,4,46764,6637084
+4024,AUS,Australia,Oceania,tropical cyclone,2013,1.5,1,118028,36588232
+4026,BWA,Botswana,Africa,heavy/torrential rain,2013,1.5,6,62416,13430984
+4028,PNG,Papua New Guinea,Oceania,heavy/torrential rain,2012,1.0,2,35287,7083053
+4037,NAM,Namibia,Africa,heavy/torrential rain,2013,1.0,5,208222,17577796
+4051,USA,United States,North America,snowmelt/ice,2013,1.0,2,276509,12256140
+4055,SOM,Somalia,Africa,heavy/torrential rain,2013,2.0,3,3197,15417634
+4075,PRY,Paraguay,South America,heavy/torrential rain,2013,1.5,4,116946,20588129
+4078,PAK,Pakistan,Asia,heavy/torrential rain,2013,1.5,9,177136,18821287
+4079,RUS,Russia,Europe,heavy/torrential rain,2013,2.0,2,150395,16518248
+4082,PAK,Pakistan,Asia,monsoon,2013,1.5,6,299438,19346782
+4083,CHN,China,Asia,heavy/torrential rain,2013,2.0,4,1703163,47735112
+4090,KHM,Cambodia,Asia,monsoon,2013,1.5,4,368409,4145937
+4092,THA,Thailand,Asia,monsoon,2013,1.5,8,403116,10116542
+4094,SSD,South Sudan,Africa,heavy/torrential rain,2013,1.0,7,24958,16602158
+4098,IND,India,Asia,heavy/torrential rain,2013,1.5,4,237049,15768767
+4101,USA,United States,North America,heavy/torrential rain,2013,2.0,2,10997,6236521
+4105,SOM,Somalia,Africa,tropical cyclone,2013,1.5,4,7905,6986627
+4111,GBR,United Kingdom,Europe,heavy/torrential rain,2013,1.5,2,357260,5493167
+4115,USA,United States,North America,heavy/torrential rain,2013,1.0,1,54526,7048247
+4117,BOL,Bolivia,South America,heavy/torrential rain,2014,2.0,5,765669,34571243
+4130,AUS,Australia,Oceania,heavy/torrential rain,2014,1.5,1,12731,10076869
+4137,TZA,Tanzania,Africa,heavy/torrential rain,2014,1.5,2,25561,6234315
+4140,TZA,Tanzania,Africa,heavy/torrential rain,2014,1.0,2,18078,6241798
+4146,CHN,China,Asia,heavy/torrential rain,2014,1.0,4,99807,3186528
+4150,PRY,Paraguay,South America,heavy/torrential rain,2014,2.0,5,512495,29070503
+4153,PHL,Philippines,Asia,heavy/torrential rain,2014,1.0,1,12449,1890682
+4154,IND,India,Asia,monsoon,2014,1.0,3,3650,2724468
+4156,THA,Thailand,Asia,heavy/torrential rain,2014,1.0,5,3280,4031432
+4157,NZL,New Zealand,Oceania,heavy/torrential rain,2014,1.0,1,5115,887117
+4159,BRA,Brazil,South America,heavy/torrential rain,2014,2.0,7,592589,69803288
+4163,BRA,Brazil,South America,heavy/torrential rain,2014,2.0,3,256040,8896137
+4171,IND,India,Asia,monsoon,2014,1.5,4,137296,12706004
+4174,IND,India,Asia,monsoon,2014,1.5,4,135078,12708222
+4175,NER,Niger,Africa,heavy/torrential rain,2014,1.0,5,5188,27829969
+4176,IND,India,Asia,monsoon,2014,1.0,4,235653,2492465
+4178,BGD,Bangladesh,Asia,monsoon,2014,1.5,5,459937,15028495
+4179,PAK,Pakistan,Asia,heavy/torrential rain,2014,2.0,5,120504,6353123
+4184,THA,Thailand,Asia,monsoon,2014,1.0,3,21008,4413611
+4186,SSD,South Sudan,Africa,heavy/torrential rain,2014,1.0,3,15294,8080099
+4188,IND,India,Asia,monsoon,2014,1.5,5,313178,3255272
+4189,PHL,Philippines,Asia,tropical cyclone,2014,1.5,1,17235,1885896
+4197,MEX,Mexico,North America,tropical cyclone,2014,1.5,1,27777,7147173
+4198,IND,India,Asia,tropical cyclone,2014,1.5,1,151892,17123988
+4199,ESP,Spain,Europe,heavy/torrential rain,2014,1.0,2,3183,36505
+4201,SOM,Somalia,Africa,heavy/torrential rain,2014,1.5,3,11597,10219860
+4206,THA,Thailand,Asia,monsoon,2014,1.0,3,6461,2466700
+4211,BGR,Bulgaria,Europe,heavy/torrential rain,2014,1.5,18,91789,9155746
+4213,USA,United States,North America,heavy/torrential rain,2014,1.0,2,14373,4085760
+4215,LKA,Sri Lanka,Asia,monsoon,2014,1.5,1,11182,811473
+4216,MYS,Malaysia,Asia,monsoon,2014,2.0,3,7460,2465701
+4217,PHL,Philippines,Asia,tropical cyclone,2014,1.5,1,20892,1882239
+4218,AUS,Australia,Oceania,heavy/torrential rain,2015,1.5,1,72582,50288817
+4219,MWI,Malawi,Africa,heavy/torrential rain,2015,2.0,4,66339,14590576
+4220,BOL,Bolivia,South America,heavy/torrential rain,2015,1.5,3,22896,18247482
+4221,GRC,Greece,Europe,heavy/torrential rain,2015,1.5,17,93395,9154140
+4222,IDN,Indonesia,Asia,heavy/torrential rain,2015,1.0,1,10688,927078
+4224,MDG,Madagascar,Africa,tropical cyclone,2015,1.5,1,33465,6083080
+4225,BOL,Bolivia,South America,monsoon,2015,1.5,5,23558,46306034
+4226,AUS,Australia,Oceania,tropical cyclone,2015,1.5,1,32819,24050678
+4227,DOM,Dominican Republic,North America,heavy/torrential rain,2015,1.0,2,3329,610157
+4230,USA,United States,North America,heavy/torrential rain,2015,1.5,1,56207,7046566
+4231,IDN,Indonesia,Asia,heavy/torrential rain,2015,1.0,1,21592,1397989
+4233,AGO,Angola,Africa,heavy/torrential rain,2015,1.5,1,7732,3109119
+4239,IND,India,Asia,heavy/torrential rain,2015,1.5,3,11134,3534037
+4241,MDG,Madagascar,Africa,heavy/torrential rain,2015,1.5,1,50753,3989931
+4242,KAZ,Kazakhstan,Asia,snowmelt/ice,2015,1.0,5,700845,20393965
+4251,IND,India,Asia,heavy/torrential rain,2015,1.0,1,5111,3700844
+4258,RUS,Russia,Europe,heavy/torrential rain,2015,1.0,4,1672328,38985779
+4259,IND,India,Asia,monsoon,2015,1.5,5,116942,2611176
+4265,IND,India,Asia,monsoon,2015,1.5,1,6175,1960407
+4272,PAK,Pakistan,Asia,monsoon,2015,1.5,5,92822,5225508
+4274,USA,United States,North America,heavy/torrential rain,2015,1.5,1,21084,7081689
+4275,GUY,Guyana,South America,heavy/torrential rain,2015,1.5,2,1479,3029596
+4276,BRA,Brazil,South America,heavy/torrential rain,2015,1.0,4,114749,19016638
+4280,VNM,Vietnam,Asia,heavy/torrential rain,2015,2.0,3,16853,4702222
+4282,IND,India,Asia,tropical cyclone,2015,2.0,6,413700,36015468
+4283,MMR,Myanmar,Asia,monsoon,2015,2.0,4,84802,5811302
+4288,IND,India,Asia,monsoon,2015,1.0,5,226880,2501238
+4293,VNM,Vietnam,Asia,heavy/torrential rain,2015,1.0,5,21912,6147987
+4294,NGA,Nigeria,Africa,heavy/torrential rain,2015,1.5,4,19390,10071960
+4300,PHL,Philippines,Asia,tropical cyclone,2015,2.0,1,22807,1880324
+4301,URY,Uruguay,South America,heavy/torrential rain,2015,2.0,5,202049,31900256
+4305,EGY,Egypt,Africa,heavy/torrential rain,2015,1.5,2,50223,13404374
+4306,BHS,Bahamas,North America,tropical cyclone,2015,1.5,2,45289,134727
+4309,IND,India,Asia,tropical cyclone,2015,2.0,1,40917,3665038
+4314,USA,United States,North America,heavy/torrential rain,2015,2.0,2,665766,60153362
+4315,PRY,Paraguay,South America,heavy/torrential rain,2015,2.0,5,647701,29447536
+4317,KEN,Kenya,Africa,heavy/torrential rain,2015,1.5,3,6791,5050623
+4318,PHL,Philippines,Asia,tropical cyclone,2015,1.5,1,37669,1865462
+4319,GBR,United Kingdom,Europe,heavy/torrential rain,2015,2.0,2,533097,5317330
+4322,BRA,Brazil,South America,heavy/torrential rain,2016,1.0,1,3253,1946512
+4324,TZA,Tanzania,Africa,heavy/torrential rain,2016,1.0,7,58779,13151938
+4325,BRA,Brazil,South America,heavy/torrential rain,2016,1.0,4,109303,16963183
+4326,ECU,Ecuador,South America,heavy/torrential rain,2016,1.5,5,21151,29456471
+4327,AUS,Australia,Oceania,heavy/torrential rain,2016,1.5,1,1467,9310887
+4328,GBR,United Kingdom,Europe,heavy/torrential rain,2016,1.5,2,21485,4115208
+4330,IDN,Indonesia,Asia,heavy/torrential rain,2016,1.0,1,56780,6284983
+4334,SRB,Serbia,Europe,heavy/torrential rain,2016,1.5,9,10080,5748894
+4335,BOL,Bolivia,South America,heavy/torrential rain,2016,1.0,3,5451,18264927
+4337,USA,United States,North America,heavy/torrential rain,2016,2.0,2,215366,13400911
+4339,PAK,Pakistan,Asia,heavy/torrential rain,2016,1.5,4,21384,4967089
+4340,ARG,Argentina,South America,heavy/torrential rain,2016,1.0,2,189169,10661504
+4346,URY,Uruguay,South America,heavy/torrential rain,2016,2.0,3,318790,22253058
+4350,URY,Uruguay,South America,heavy/torrential rain,2016,2.0,3,436021,9222166
+4355,IND,India,Asia,heavy/torrential rain,2016,1.5,5,130427,6624288
+4357,TZA,Tanzania,Africa,heavy/torrential rain,2016,1.5,2,54455,6358113
+4358,RUS,Russia,Europe,snowmelt/ice,2016,1.0,2,420323,13258382
+4359,USA,United States,North America,heavy/torrential rain,2016,1.5,2,73724,13541811
+4364,IDN,Indonesia,Asia,heavy/torrential rain,2016,1.5,1,22374,1397207
+4365,MMR,Myanmar,Asia,monsoon,2016,2.0,4,195377,4531777
+4376,MYS,Malaysia,Asia,heavy/torrential rain,2016,1.0,4,3157,2470004
+4378,IND,India,Asia,monsoon,2016,1.5,4,66206,23297365
+4381,ZAF,South Africa,Africa,heavy/torrential rain,2016,1.0,4,9515,3816896
+4382,BGD,Bangladesh,Asia,monsoon,2016,1.5,6,690273,18593137
+4388,USA,United States,North America,heavy/torrential rain,2016,2.0,1,24489,834930
+4390,THA,Thailand,Asia,monsoon,2016,1.0,3,31774,3155895
+4391,MLI,Mali,Africa,heavy/torrential rain,2016,1.5,3,1392,13659866
+4403,THA,Thailand,Asia,monsoon,2016,1.5,3,40738,2568958
+4412,ARG,Argentina,South America,heavy/torrential rain,2016,1.5,3,256694,15962878
+4423,THA,Thailand,Asia,monsoon,2016,1.5,6,50832,6856053
+4427,ARG,Argentina,South America,heavy/torrential rain,2016,1.5,3,154525,23112890
+4428,AUS,Australia,Oceania,heavy/torrential rain,2016,1.5,1,90243,36921827
+4432,THA,Thailand,Asia,heavy/torrential rain,2016,1.5,4,21934,2451227
+4434,USA,United States,North America,heavy/torrential rain,2017,1.5,1,18744,2298840
+4435,BRA,Brazil,South America,heavy/torrential rain,2017,1.0,5,144306,35511557
+4439,MOZ,Mozambique,Africa,heavy/torrential rain,2017,1.5,2,16793,5029023
+4444,USA,United States,North America,heavy/torrential rain,2017,1.5,2,131088,5882282
+4451,AUS,Australia,Oceania,heavy/torrential rain,2017,1.0,1,17120,12828176
+4455,NAM,Namibia,Africa,heavy/torrential rain,2017,1.0,4,14108,21503839
+4458,AUS,Australia,Oceania,tropical cyclone,2017,2.0,1,70530,13238465
+4459,BGD,Bangladesh,Asia,heavy/torrential rain,2017,1.0,5,125184,2522911
+4461,NZL,New Zealand,Oceania,heavy/torrential rain,2017,2.0,1,4076,888156
+4462,ARG,Argentina,South America,tropical cyclone,2017,1.5,2,34700,5324546
+4464,ARG,Argentina,South America,heavy/torrential rain,2017,1.5,5,282162,27636410
+4465,KAZ,Kazakhstan,Asia,snowmelt/ice,2017,1.5,4,1830479,46723121
+4472,KEN,Kenya,Africa,heavy/torrential rain,2017,1.0,2,14826,4897009
+4483,IND,India,Asia,monsoon,2017,1.0,5,106793,5693235
+4485,PHL,Philippines,Asia,heavy/torrential rain,2017,1.0,1,12384,1890747
+4495,VEN,Venezuela,South America,heavy/torrential rain,2017,1.5,2,172263,10161886
+4499,IND,India,Asia,monsoon,2017,1.0,2,67267,3099235
+4500,VNM,Vietnam,Asia,heavy/torrential rain,2017,1.0,2,8810,1350463
+4503,DEU,Germany,Europe,heavy/torrential rain,2017,1.5,4,3959,6869004
+4507,IND,India,Asia,monsoon,2017,2.0,5,401172,25846980
+4508,BGD,Bangladesh,Asia,monsoon,2017,1.5,5,560692,18725067
+4515,CHN,China,Asia,tropical cyclone,2017,2.0,4,7420,3278915
+4516,USA,United States,North America,tropical cyclone,2017,2.0,6,215709,8343492
+4562,PRY,Paraguay,South America,heavy/torrential rain,2018,1.0,4,55899,17016587
+4569,ARG,Argentina,South America,heavy/torrential rain,2018,1.5,6,355581,30662542
+4577,BOL,Bolivia,South America,heavy/torrential rain,2018,1.5,3,33280,18237098
+4579,AUS,Australia,Oceania,heavy/torrential rain,2018,1.5,1,46412,6946676
+4580,ALB,Albania,Europe,snowmelt/ice,2018,1.0,10,25644,2280610
+4581,HRV,Croatia,Europe,snowmelt/ice,2018,1.0,10,36578,3172023
+4583,GRC,Greece,Europe,heavy/torrential rain,2018,1.0,9,13573,2292681
+4586,AGO,Angola,Africa,heavy/torrential rain,2018,1.5,6,223186,33278150
+4589,USA,United States,North America,heavy/torrential rain,2018,1.5,2,21580,3451801
+4590,MDG,Madagascar,Africa,tropical cyclone,2018,1.5,1,17497,4023187
+4594,USA,United States,North America,heavy/torrential rain,2018,1.5,1,38052,9926682
+4597,GRC,Greece,Europe,heavy/torrential rain,2018,1.5,12,66927,2638254
+4602,BDI,Burundi,Africa,heavy/torrential rain,2018,1.0,8,28982,9072306
+4603,RWA,Rwanda,Africa,heavy/torrential rain,2018,1.5,8,23036,9078252
+4632,MMR,Myanmar,Asia,monsoon,2018,1.5,3,99089,5571071
+4640,IND,India,Asia,monsoon,2018,1.0,2,39578,3116119
+4645,PAK,Pakistan,Asia,monsoon,2018,1.0,2,40225,4948248
+4652,KHM,Cambodia,Asia,tropical cyclone,2018,1.5,2,12545,4601859
+4653,VNM,Vietnam,Asia,tropical cyclone,2018,1.5,2,35607,4683468
+4654,MNG,Mongolia,Asia,heavy/torrential rain,2018,1.0,3,419738,53942304
+4662,COL,Colombia,South America,heavy/torrential rain,2018,1.5,4,100101,14564317
+4665,IND,India,Asia,monsoon,2018,1.5,3,439809,2288309
+4666,MMR,Myanmar,Asia,monsoon,2018,1.5,2,125230,4601924
+4667,NGA,Nigeria,Africa,heavy/torrential rain,2018,2.0,2,137310,16265270
+4673,IND,India,Asia,monsoon,2018,1.5,4,232471,12610829
+4676,USA,United States,North America,tropical cyclone,2018,2.0,1,11983,3360255
+4683,GHA,Ghana,Africa,dam/levee failure,2018,1.5,2,30468,4889133
+4695,MEX,Mexico,North America,tropical cyclone,2018,1.5,2,49722,12610463
+4703,PRY,Paraguay,South America,heavy/torrential rain,2018,1.0,4,177390,20527685
+4704,VNM,Vietnam,Asia,tropical cyclone,2018,1.0,3,107496,4142610
+4711,USA,United States,North America,heavy/torrential rain,2018,1.5,2,53038,4478534

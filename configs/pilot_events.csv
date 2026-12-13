@@ -1,0 +1,16 @@
+id,primary_iso3,primary_country,continent,cause_group,year,dfo_severity,n_countries,n_flooded,n_dry
+2789,IDN,Indonesia,Asia,monsoon,2006,1.0,1,29814,1389767
+2592,PHL,Philippines,Asia,heavy/torrential rain,2004,1.0,1,51840,1851291
+2726,CHN,China,Asia,tropical cyclone,2005,1.0,1,71484,4946307
+3801,KAZ,Kazakhstan,Asia,snowmelt/ice,2011,1.5,2,506561,17875718
+3098,ZAF,South Africa,Africa,heavy/torrential rain,2007,1.5,1,5468,1651309
+4241,MDG,Madagascar,Africa,heavy/torrential rain,2015,1.5,1,50753,3989931
+4105,SOM,Somalia,Africa,tropical cyclone,2013,1.5,4,7905,6986627
+3931,RUS,Russia,Europe,heavy/torrential rain,2012,1.5,1,475337,15324777
+2428,GBR,United Kingdom,Europe,snowmelt/ice,2004,1.0,2,45101,4091592
+2115,USA,United States,North America,heavy/torrential rain,2003,1.0,1,277813,34635911
+4197,MEX,Mexico,North America,tropical cyclone,2014,1.5,1,27777,7147173
+2596,ARG,Argentina,South America,heavy/torrential rain,2004,1.0,1,31012,6392341
+3890,BRA,Brazil,South America,heavy/torrential rain,2012,1.0,1,54038,12241573
+4428,AUS,Australia,Oceania,heavy/torrential rain,2016,1.5,1,90243,36921827
+4226,AUS,Australia,Oceania,tropical cyclone,2015,1.5,1,32819,24050678
