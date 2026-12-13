@@ -133,6 +133,9 @@ distribution of flood causes, native scale of the flooded band.
 - clear_perc filter is nearly inactive (≥99.9% of footprint pixels ≥ 0.8). The 0.8 rerun on 148 events gives identical AUC.
 - Sen1Floods11 check (`scripts/sen1floods11_check.py`): GFD-trained XGB gives AUC 0.856 on 16,056 hand-labelled 250 m cells
   (0.854 with those countries removed); GFD misses ~53% of hand-labelled flooded cells (κ 0.50) → GFD labels are conservative.
+- **Manuscript (Geographies/MDPI): `paper/manuscript/`.** Edit `manuscript_src.md` + `references.py` only; `python paper/manuscript/build.py`
+  numbers citations by first appearance and writes `build/manuscript.docx` + `supplementary.docx`. Figures: `scripts/make_paper_figures.py`
+  (600 dpi). Open items: `SUBMISSION_CHECKLIST.md` (names, CRediT, AI declaration, MDPI template, reviewers).
 - Drafts in paper/: introduction, methods, results, discussion+conclusions. References confirmed in references_verified.md.
 
 ## Repository layout

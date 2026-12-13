@@ -47,5 +47,7 @@ for ax in (a, b):
     ax.set_xlabel("Number of training flood events")
     ax.grid(axis="y", color="#e6e4dd", lw=0.6)
 b.set_xlim(sizes[0] / 1.3, sizes[-1] * 3.2)  # room for the direct labels
-fig.savefig(REPO / "outputs/figures/m03_training_diversity.png", dpi=300)
-fig.savefig(REPO / "outputs/figures/m03_training_diversity.pdf")
+for out in (REPO / "outputs/figures/m03_training_diversity", REPO / "outputs/figures/paper/fig5_training_diversity"):
+    out.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(out.with_suffix(".png"), dpi=600)
+    fig.savefig(out.with_suffix(".pdf"))
