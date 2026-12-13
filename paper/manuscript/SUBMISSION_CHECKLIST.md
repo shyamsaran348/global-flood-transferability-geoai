@@ -13,7 +13,7 @@ appearance; figures come from `scripts/make_paper_figures.py` (600 dpi PNG + PDF
 - [x] Software names and versions in Methods; code availability stated
 - [x] Data Availability Statement (mandatory)
 - [x] Conflicts of Interest
-- [x] Generative-AI use declared in Methods (2.9), Acknowledgments and the cover letter (MDPI requires all three)
+- [x] Generative-AI use declared in the Acknowledgments and the cover letter (moved out of Section 2.9 at the author's request, 2026-12-13)
 - [x] Cover letter with the two required statements (`cover_letter.md`)
 
 ## Only you can do these

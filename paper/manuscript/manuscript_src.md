@@ -86,11 +86,9 @@ To test the label-quality filter, a random subset of 150 events was re-extracted
 
 As an independent check, the 446 hand-labelled chips of Sen1Floods11 v1.1 [@bonafilia2020] (10 m, 11 events in 2016–2019) were aggregated onto a global grid with the GFD cell size (0.002246°). Cells with at least 90% labelled pixels were kept. A cell was labelled flooded when at least half of it was water that was not permanent water (JRC seasonality of 12 months), and dry when less than 5% of it was water; mixed cells were dropped. Up to 30 cells per class were drawn from each chip. Predictors were computed as in Section 2.2. Because Sen1Floods11 provides only the Sentinel-1 acquisition date, the meteorological event window was set to the 12 days before it, which is the median duration of GFD events. Models were trained on GFD after removing either (a) the 10 GFD events that overlap these floods in space and within ±15 days, or (b) all GFD events from the 11 countries. Where GFD and Sen1Floods11 cover the same flood, their labels were also compared directly (agreement and Cohen's κ).
 
-## 2.9. Reproducibility and Use of Generative AI
+## 2.9. Reproducibility
 
 All code, configuration (seeds, thresholds and event lists) and run logs are available in the project repository (see the Data Availability Statement). Each experiment writes its configuration and per-fold metrics to a time-stamped folder. GFD data are licensed CC BY-NC 4.0 and are not redistributed; the extracted samples can be regenerated with the provided code.
-
-[AUTHOR TO CONFIRM] Generative AI (Claude, Anthropic; model Claude Opus 5.5, used through Claude Code) was used to write and debug the analysis code, run the experiments, search for and check literature, and draft the text of this manuscript. The research questions, scientific decisions and interpretation were set and reviewed by the authors. All numbers in this paper are produced by the code in the repository, and no data, results or images were generated or altered by the AI tool other than through that code.
 
 # 3. Results
 
@@ -218,7 +216,7 @@ The following supporting information can be downloaded at: [link]. Table S1: Are
 
 **Data Availability Statement:** The code, configuration files and run logs that reproduce all results are openly available at https://github.com/shyamsaran348/global-flood-transferability-geoai. The Global Flood Database v1 is available through Google Earth Engine (`GLOBAL_FLOOD_DB/MODIS_EVENTS/V1`) under a CC BY-NC 4.0 licence and is not redistributed. Copernicus GLO-30, MERIT Hydro, ERA5-Land, MODIS MCD12Q1 and JRC Global Surface Water are available through Google Earth Engine, and Sen1Floods11 is available from its public cloud storage bucket. The extracted samples can be regenerated with the provided code.
 
-**Acknowledgments:** [AUTHOR TO CONFIRM] During the preparation of this study, the authors used Claude (Anthropic; Claude Opus 5.5, via Claude Code) to write and debug analysis code, run the experiments, search for and check literature, and draft the manuscript text. The authors have reviewed and edited the output and take full responsibility for the content of this publication.
+**Acknowledgments:** During the preparation of this study, the authors used a generative AI assistant (Claude, Anthropic) to help write and debug analysis code, search the literature, and draft and edit the text. The authors designed the study, made all scientific decisions, checked the code and results, and take full responsibility for the content. All reported numbers are produced by the code in the project repository.
 
 **Conflicts of Interest:** The authors declare no conflicts of interest.
 

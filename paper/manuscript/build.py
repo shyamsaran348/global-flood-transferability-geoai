@@ -179,6 +179,34 @@ def _set_jc(styles_xml: str, style_id: str, value: str) -> str:
     return styles_xml.replace(m.group(0), block)
 
 
+TABLE_BORDERS = "<w:tblBorders>" + "".join(
+    f'<w:{side} w:val="single" w:sz="4" w:space="0" w:color="000000"/>'
+    for side in ("top", "left", "bottom", "right", "insideH", "insideV")) + "</w:tblBorders>"
+
+
+def style_tables(docx: Path) -> None:
+    """Give every table single black borders on all cells, and left-align cell text (justified text in
+    narrow cells leaves large gaps between words)."""
+    import zipfile
+
+    tmp = docx.with_suffix(".tmp")
+    with zipfile.ZipFile(docx) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            xml = zin.read(item.filename)
+            if item.filename == "word/document.xml":
+                def fix(m):
+                    t = re.sub(r"<w:tblBorders>.*?</w:tblBorders>", "", m.group(0), flags=re.S)
+                    t = re.sub(r"(<w:tblPr>)", r"\1" + TABLE_BORDERS, t, count=1)
+                    t = re.sub(r"<w:jc [^>]*/>", "", t)
+                    t = t.replace("<w:pPr/>", "<w:pPr></w:pPr>")
+                    t = re.sub(r"<w:p>(?!<w:pPr>)", "<w:p><w:pPr></w:pPr>", t)
+                    t = re.sub(r"<w:p( [^>]*)?>(?!<w:pPr>)", r"<w:p\1><w:pPr></w:pPr>", t)
+                    return re.sub(r"<w:pPr>((?:<w:pStyle [^>]*/>)?)", r'<w:pPr>\1<w:jc w:val="left"/>', t)
+                xml = re.sub(r"<w:tbl>.*?</w:tbl>", fix, xml.decode(), flags=re.S).encode()
+            zout.writestr(item, xml)
+    tmp.replace(docx)
+
+
 def main():
     src = (HERE / "manuscript_src.md").read_text()
     body, order = number_citations(src)
@@ -191,6 +219,7 @@ def main():
     for name in ("manuscript", "supplementary"):
         subprocess.run(["pandoc", str(OUT / f"{name}.md"), "-o", str(OUT / f"{name}.docx"),
                         "--reference-doc", str(ref), "--resource-path", str(HERE)], check=True, cwd=HERE)
+        style_tables(OUT / f"{name}.docx")
     unused = sorted(set(REFS) - set(order))
     words = len(re.sub(r"[*\[\]]", "", src.split("**Abstract:**")[1].split("**Keywords:**")[0]).split())
     print(f"{len(order)} references cited; unused keys: {unused or 'none'}; abstract {words} words")
