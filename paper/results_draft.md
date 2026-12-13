@@ -124,3 +124,20 @@ two failed on Earth Engine concurrency limits) left 99.9% of sample points uncha
 88,030), and unseen-event ROC-AUC was identical (0.920 under both; random split 0.953 vs 0.952) [TAB S2].
 GFD footprint pixels are almost all observed cloud-free for most of the event, so this filter is not
 a meaningful source of uncertainty in our results.
+
+## 3.8 Independent check against Sen1Floods11 hand labels
+
+Sen1Floods11 hand labels from 11 events (2016–2019; Bonafilia et al., 2020) were aggregated to 250 m
+cells (16,056 cells after removing permanent water and mixed cells; 20% flooded) [TAB S3]. A model
+trained only on GFD reaches ROC-AUC 0.856 (XGBoost; random forest 0.849, logistic regression 0.761)
+after removing the 10 GFD events that overlap these floods, and 0.854 when all GFD events from the
+11 countries are removed. Per event, ROC-AUC ranges from 0.69 (Somalia) to 0.95 (Nigeria), median
+0.87. Spain improves from 0.78 to 0.84 when other Spanish GFD events are allowed in training, a
+small-scale repeat of the few-shot result in Section 3.5. PR-AUC, F1 and MCC are not comparable
+with the GFD results because the flooded share here is 20%, not 50%.
+
+Where a GFD event covers the same place within ±15 days of the Sentinel-1 date (6 events, 8,654
+cells), the two label sources agree on 84% of cells (Cohen's κ = 0.50). Disagreement is almost all
+omission by GFD: GFD marks as flooded only 47% of the cells that are flooded in the hand labels, but
+only 4% of hand-labelled dry cells. Agreement varies widely between events (κ = 0.07 for the Mekong
+2018 floods to 0.79 for Nigeria 2018).

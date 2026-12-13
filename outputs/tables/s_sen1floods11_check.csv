@@ -1,0 +1,29 @@
+setup,model,event,roc_auc,pr_auc,f1,mcc,brier,ece,n
+GFD minus overlapping events,lr,all,0.761,0.426,0.444,0.283,0.173,0.173,16056
+GFD minus overlapping events,rf,all,0.849,0.538,0.565,0.444,0.143,0.124,16056
+GFD minus overlapping events,xgb,all,0.856,0.544,0.577,0.459,0.136,0.11,16056
+GFD minus overlapping events,xgb,Bolivia,0.836,0.593,0.655,0.512,0.24,0.298,641
+GFD minus overlapping events,xgb,Ghana,0.912,0.658,0.635,0.572,0.082,0.068,1570
+GFD minus overlapping events,xgb,India,0.866,0.611,0.667,0.549,0.147,0.119,2664
+GFD minus overlapping events,xgb,Mekong,0.924,0.817,0.597,0.555,0.116,0.098,1196
+GFD minus overlapping events,xgb,Nigeria,0.95,0.897,0.653,0.604,0.115,0.12,677
+GFD minus overlapping events,xgb,Pakistan,0.865,0.574,0.486,0.403,0.137,0.213,961
+GFD minus overlapping events,xgb,Paraguay,0.837,0.563,0.513,0.397,0.206,0.249,2463
+GFD minus overlapping events,xgb,Somalia,0.694,0.374,0.493,0.273,0.224,0.209,1042
+GFD minus overlapping events,xgb,Spain,0.84,0.448,0.56,0.428,0.156,0.158,1103
+GFD minus overlapping events,xgb,Sri-Lanka,0.935,0.723,0.601,0.571,0.068,0.039,1407
+GFD minus overlapping events,xgb,USA,0.931,0.535,0.473,0.435,0.068,0.066,2332
+GFD minus the 11 countries,lr,all,0.761,0.426,0.442,0.282,0.171,0.17,16056
+GFD minus the 11 countries,rf,all,0.85,0.542,0.559,0.436,0.137,0.108,16056
+GFD minus the 11 countries,xgb,all,0.854,0.54,0.547,0.425,0.131,0.082,16056
+GFD minus the 11 countries,xgb,Bolivia,0.829,0.564,0.66,0.519,0.231,0.281,641
+GFD minus the 11 countries,xgb,Ghana,0.913,0.649,0.552,0.496,0.079,0.042,1570
+GFD minus the 11 countries,xgb,India,0.865,0.614,0.663,0.542,0.149,0.117,2664
+GFD minus the 11 countries,xgb,Mekong,0.925,0.817,0.556,0.525,0.121,0.102,1196
+GFD minus the 11 countries,xgb,Nigeria,0.952,0.899,0.527,0.506,0.129,0.138,677
+GFD minus the 11 countries,xgb,Pakistan,0.887,0.581,0.533,0.482,0.087,0.081,961
+GFD minus the 11 countries,xgb,Paraguay,0.835,0.558,0.517,0.391,0.183,0.208,2463
+GFD minus the 11 countries,xgb,Somalia,0.703,0.382,0.473,0.243,0.212,0.184,1042
+GFD minus the 11 countries,xgb,Spain,0.782,0.366,0.319,0.162,0.174,0.138,1103
+GFD minus the 11 countries,xgb,Sri-Lanka,0.942,0.741,0.651,0.618,0.066,0.048,1407
+GFD minus the 11 countries,xgb,USA,0.9,0.478,0.309,0.292,0.073,0.066,2332

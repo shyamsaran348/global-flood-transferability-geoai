@@ -55,6 +55,14 @@ continents and samples where the model performed worse, under both thresholds we
 recommend reporting it alongside any transferred flood map, so that users know which areas are
 extrapolations.
 
+**Independent labels.** On Sen1Floods11 hand labels from countries the model had never seen, ROC-AUC was
+0.85, lower than within GFD (0.918 for unseen countries) but of the same order as the weakest GFD
+continent. Part of this drop is a change of label definition (10 m single-date hand labels vs a
+250 m MODIS maximum extent), so it is an upper bound on the true loss of skill, not an estimate of it.
+The agreement analysis shows that GFD is a conservative label source. A model trained on it learns
+where floods are *reliably observed from MODIS*, which favours large, open, flat floodplains. This is
+one more reason to restrict claims to the kind of events the GFD represents.
+
 ## 4.3 Which predictors transfer
 
 Hydrography transferred best: adding HAND, upstream area, TWI and distance to river to terrain gave
@@ -88,8 +96,11 @@ this number should be treated as a minimum rather than a target.
   floods are under-represented, so our results describe transfer among large observed floods,
   not all floods. MODIS 250 m pixels mix flooded and dry land, and residuals stay spatially
   autocorrelated within events (Moran's I significant in 99.7%), so part of the error is label or
-  scale error rather than model error. We did not run an independent check against
-  higher-resolution labels (e.g. Sen1Floods11; Bonafilia et al., 2020). [Remove if added.]
+  scale error rather than model error. Against independent Sen1Floods11 hand labels, GFD missed
+  about half of the flooded cells but rarely marked dry land as flooded. GFD "non-flooded" samples
+  therefore contain flooded land, and this label noise affects every score we report. The Sen1Floods11
+  labels are themselves a single-date snapshot rather than a maximum extent, so part of the
+  disagreement reflects timing, not error.
 - **Sampling.** Balanced 50:50 sampling fixes prevalence. AUC is unaffected, but F1, MCC, Brier and
   conformal set sizes refer to this balanced setting and would differ at real flood prevalence.
   The quality filter (clear_perc ≥ 0.5) is nearly inactive in GFD footprints; a stricter threshold (0.8) left results unchanged.

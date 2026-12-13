@@ -131,6 +131,8 @@ distribution of flood causes, native scale of the flooded band.
 - Continent swap: Europe is the hardest target from every source (0.77–0.83), yet Europe-trained models transfer OK (0.87–0.91).
 - AOA finding robust to the threshold (0.95 quantile: Europe 14.2% outside, AUC 0.768 vs 0.839).
 - clear_perc filter is nearly inactive (≥99.9% of footprint pixels ≥ 0.8). The 0.8 rerun on 148 events gives identical AUC.
+- Sen1Floods11 check (`scripts/sen1floods11_check.py`): GFD-trained XGB gives AUC 0.856 on 16,056 hand-labelled 250 m cells
+  (0.854 with those countries removed); GFD misses ~53% of hand-labelled flooded cells (κ 0.50) → GFD labels are conservative.
 - Drafts in paper/: introduction, methods, results, discussion+conclusions. References confirmed in references_verified.md.
 
 ## Repository layout

@@ -115,7 +115,21 @@ training.
   slope, HAND, rainfall, snowmelt, flooded fraction, severity, year), and per-event performance
   by flood mechanism.
 
-## 2.8 Reproducibility
+## 2.8 Independent labels (Sen1Floods11)
+
+The 446 hand-labelled chips of Sen1Floods11 v1.1 (Bonafilia et al., 2020; 10 m, 11 events in
+2016–2019) were aggregated onto a global grid with the GFD cell size (0.002246°). Cells with at least
+90% labelled pixels were kept. A cell was labelled flooded when at least half of it was water
+that is not permanent water (JRC Global Surface Water seasonality of 12 months). A cell was labelled
+dry when less than 5% of it was water and it was not mostly permanent water. Mixed cells were dropped.
+Up to 30 cells per class were drawn from each chip (seed 42). Predictors were computed as in
+Section 2.2. Sen1Floods11 provides only the Sentinel-1 date, so the meteorological "event" window was
+set to the 12 days before it (the median GFD event duration). Models were trained on GFD after
+removing (a) the 10 GFD events that overlap these floods in space and within ±15 days, or (b) all GFD
+events from the 11 countries. Where GFD and Sen1Floods11 cover the same flood, their labels were
+compared directly (agreement and Cohen's κ).
+
+## 2.9 Reproducibility
 
 All code, configuration (seeds, thresholds, event lists) and run logs are in the project
 repository; each experiment writes its configuration and per-fold metrics to `experiments/`.
