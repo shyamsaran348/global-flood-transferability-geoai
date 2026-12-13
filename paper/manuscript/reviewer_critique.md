@@ -77,7 +77,7 @@ The novelty statement also needs sharper positioning against 2025–2026 work.
 **M7. The AOA weights use the held-out continent.** The importance weights come from a global XGBoost model trained on all continents, *including* the one later held out (notebook 07). This leaks target information into the dissimilarity index. The effect is probably minor, but the AOA is presented as a label-free diagnostic.
 - **Response plan:** recompute the weights per held-out continent from a model trained without it. Effort: small.
 
-**M8. Novelty needs sharper positioning.** Five related 2026 papers address leakage, calibration or conformal prediction in flood mapping (refs. 14, 16, 18, 20, 21 in the current numbering). The Introduction says these are single-region, which is true, but the paper should state precisely what is new:
+**M8. Novelty needs sharper positioning.** Five related 2026 papers address leakage, calibration or conformal prediction in flood mapping (refs. 13, 15, 17 and 18 in the current numbering; ref. 14 is from 2024). The Introduction says these are single-region, which is true, but the paper should state precisely what is new:
 - a global, multi-continent test;
 - the dependence of the gap on training-set size;
 - coverage under *geographic* shift;
