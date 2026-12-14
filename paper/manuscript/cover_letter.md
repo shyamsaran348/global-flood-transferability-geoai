@@ -17,7 +17,7 @@ The study fits the journal's scope in spatial analysis, geomatics, GIS and hydro
 
 We confirm that neither the manuscript nor any parts of its content are currently under consideration or published in another journal. All authors have approved the manuscript and agree with its submission to *Geographies*.
 
-In accordance with MDPI policy, we declare that a generative AI assistant (Claude, Anthropic) was used to help write and debug analysis code, search the literature, and draft and edit the text. Details are given in the Acknowledgments. The authors designed the study, made all scientific decisions, checked the code and results, and take full responsibility for the content.
+In accordance with MDPI policy, we declare that a generative AI assistant was used to help write and debug analysis code, search the literature, and draft and edit the text. Details are given in the Acknowledgments. The authors designed the study, made all scientific decisions, checked the code and results, and take full responsibility for the content.
 
 Sincerely,
 

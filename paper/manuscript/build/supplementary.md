@@ -148,15 +148,49 @@
 
 | region | conformal | roc_auc | ece | coverage | coverage_flooded | coverage_dry | mean_set_size |
 |---|---|---|---|---|---|---|---|
-| Africa | marginal | 0.927 | 0.07 | 0.879 | 0.804 | 0.953 | 1.063 |
-| Africa | mondrian | 0.927 | 0.07 | 0.882 | 0.815 | 0.948 | 1.063 |
-| Asia | marginal | 0.922 | 0.037 | 0.894 | 0.914 | 0.874 | 1.129 |
-| Asia | mondrian | 0.922 | 0.037 | 0.891 | 0.932 | 0.851 | 1.133 |
-| Europe | marginal | 0.826 | 0.046 | 0.819 | 0.767 | 0.87 | 1.123 |
-| Europe | mondrian | 0.826 | 0.046 | 0.819 | 0.796 | 0.843 | 1.128 |
-| North America | marginal | 0.915 | 0.021 | 0.897 | 0.869 | 0.925 | 1.134 |
-| North America | mondrian | 0.915 | 0.021 | 0.901 | 0.896 | 0.906 | 1.148 |
-| Oceania | marginal | 0.895 | 0.014 | 0.875 | 0.847 | 0.903 | 1.123 |
-| Oceania | mondrian | 0.895 | 0.014 | 0.875 | 0.873 | 0.876 | 1.126 |
-| South America | marginal | 0.943 | 0.018 | 0.904 | 0.92 | 0.888 | 1.079 |
-| South America | mondrian | 0.943 | 0.018 | 0.902 | 0.934 | 0.871 | 1.082 |
+| Africa | marginal | 0.927 | 0.076 | 0.881 | 0.804 | 0.957 | 1.073 |
+| Africa | mondrian | 0.927 | 0.076 | 0.885 | 0.824 | 0.945 | 1.066 |
+| Asia | marginal | 0.922 | 0.035 | 0.884 | 0.903 | 0.865 | 1.103 |
+| Asia | mondrian | 0.922 | 0.035 | 0.88 | 0.921 | 0.84 | 1.104 |
+| Europe | marginal | 0.826 | 0.044 | 0.817 | 0.762 | 0.871 | 1.118 |
+| Europe | mondrian | 0.826 | 0.044 | 0.816 | 0.806 | 0.827 | 1.126 |
+| North America | marginal | 0.915 | 0.023 | 0.896 | 0.872 | 0.92 | 1.131 |
+| North America | mondrian | 0.915 | 0.023 | 0.899 | 0.89 | 0.908 | 1.141 |
+| Oceania | marginal | 0.895 | 0.013 | 0.873 | 0.844 | 0.9 | 1.118 |
+| Oceania | mondrian | 0.895 | 0.013 | 0.873 | 0.878 | 0.868 | 1.123 |
+| South America | marginal | 0.943 | 0.018 | 0.908 | 0.924 | 0.892 | 1.09 |
+| South America | mondrian | 0.943 | 0.018 | 0.906 | 0.938 | 0.875 | 1.094 |
+
+**Table S9.** Mean |SHAP| of XGBoost models trained without the continent they explain: values on 4000 samples of each held-out continent (target) and, for snowmelt, the ratio to the same model's training samples (source). Ten most important predictors.
+
+| predictor | Africa | Asia | Europe | North America | Oceania | South America |
+|---|---|---|---|---|---|---|
+| slope | 0.935 | 0.944 | 0.82 | 0.871 | 0.89 | 1.008 |
+| hand | 0.958 | 0.873 | 0.869 | 0.737 | 0.817 | 0.964 |
+| lc_cropland | 0.366 | 0.511 | 0.452 | 0.486 | 0.307 | 0.358 |
+| lc_shrub_grass | 0.446 | 0.407 | 0.392 | 0.381 | 0.455 | 0.395 |
+| dist_river | 0.363 | 0.428 | 0.415 | 0.371 | 0.415 | 0.399 |
+| elevation | 0.37 | 0.415 | 0.427 | 0.507 | 0.381 | 0.29 |
+| twi | 0.284 | 0.301 | 0.41 | 0.331 | 0.354 | 0.284 |
+| snowmelt_30d | 0.272 | 0.302 | 0.348 | 0.27 | 0.224 | 0.284 |
+| lc_forest | 0.144 | 0.207 | 0.124 | 0.163 | 0.156 | 0.264 |
+| sm_antecedent | 0.271 | 0.146 | 0.145 | 0.098 | 0.14 | 0.111 |
+| snowmelt target/source | 0.92 | 1.1 | 2.08 | 1.26 | 0.89 | 1.08 |
+
+**Table S10.** XGBoost ROC-AUC under country and continent hold-outs with events assigned to their DFO primary country (main design) and with every training event that touches the test region removed (strict). Test sets are identical.
+
+| scheme | fold | ROC-AUC (main) | ROC-AUC (strict) | training events removed |
+|---|---|---|---|---|
+| country_5fold | fold 0 | 0.914 | 0.911 | 191 |
+| country_5fold | fold 1 | 0.903 | 0.902 | 274 |
+| country_5fold | fold 2 | 0.885 | 0.881 | 141 |
+| country_5fold | fold 3 | 0.939 | 0.934 | 156 |
+| country_5fold | fold 4 | 0.948 | 0.942 | 196 |
+| country_5fold | pooled | 0.921 | 0.917 |  |
+| leave_one_continent_out | Africa | 0.927 | 0.927 | 12 |
+| leave_one_continent_out | Asia | 0.922 | 0.921 | 42 |
+| leave_one_continent_out | Europe | 0.831 | 0.825 | 20 |
+| leave_one_continent_out | North America | 0.916 | 0.915 | 11 |
+| leave_one_continent_out | Oceania | 0.895 | 0.896 | 1 |
+| leave_one_continent_out | South America | 0.943 | 0.942 | 1 |
+| leave_one_continent_out | pooled | 0.913 | 0.912 |  |

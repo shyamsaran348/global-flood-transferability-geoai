@@ -1,0 +1,27 @@
+scheme,fold,design,train_events,events_removed,roc_auc
+country_5fold,fold 0,primary country,646.0,0.0,0.914
+country_5fold,fold 0,strict,455.0,191.0,0.911
+country_5fold,fold 1,primary country,730.0,0.0,0.903
+country_5fold,fold 1,strict,456.0,274.0,0.902
+country_5fold,fold 2,primary country,755.0,0.0,0.885
+country_5fold,fold 2,strict,614.0,141.0,0.881
+country_5fold,fold 3,primary country,666.0,0.0,0.939
+country_5fold,fold 3,strict,510.0,156.0,0.934
+country_5fold,fold 4,primary country,719.0,0.0,0.948
+country_5fold,fold 4,strict,523.0,196.0,0.942
+leave_one_continent_out,Africa,primary country,749.0,0.0,0.927
+leave_one_continent_out,Africa,strict,737.0,12.0,0.927
+leave_one_continent_out,Asia,primary country,496.0,0.0,0.922
+leave_one_continent_out,Asia,strict,454.0,42.0,0.921
+leave_one_continent_out,Europe,primary country,790.0,0.0,0.831
+leave_one_continent_out,Europe,strict,770.0,20.0,0.825
+leave_one_continent_out,North America,primary country,750.0,0.0,0.916
+leave_one_continent_out,North America,strict,739.0,11.0,0.915
+leave_one_continent_out,Oceania,primary country,824.0,0.0,0.895
+leave_one_continent_out,Oceania,strict,823.0,1.0,0.896
+leave_one_continent_out,South America,primary country,786.0,0.0,0.943
+leave_one_continent_out,South America,strict,785.0,1.0,0.942
+country_5fold,pooled,primary country,,,0.921
+country_5fold,pooled,strict,,,0.917
+leave_one_continent_out,pooled,primary country,,,0.913
+leave_one_continent_out,pooled,strict,,,0.912

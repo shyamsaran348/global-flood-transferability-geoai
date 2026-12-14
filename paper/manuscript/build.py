@@ -90,6 +90,19 @@ def supplementary():
     restricted = restricted.rename(columns={"index": "Scheme / share"})
     fixed_n = pd.read_csv(t / "m03_fixed_n_diversity.csv")
     cov = pd.read_csv(t / "m04_coverage_by_continent.csv")
+    st = pd.read_csv(t / "r_strict_holdout.csv")
+    strict = st.pivot_table(index=["scheme", "fold"], columns="design", values="roc_auc", sort=False).reset_index()
+    removed = st[st.design == "strict"].set_index(["scheme", "fold"]).events_removed
+    strict["training events removed"] = [int(removed.get((a, b), 0)) if b != "pooled" else "" for a, b in
+                                         zip(strict.scheme, strict.fold)]
+    strict = strict.rename(columns={"primary country": "ROC-AUC (main)", "strict": "ROC-AUC (strict)"})
+    imp = pd.read_csv(t / "r_shap_source_only.csv", index_col=0)
+    tgt = imp[[c for c in imp.columns if c.endswith("(target)")]]
+    tgt.columns = [c.replace(" (target)", "") for c in tgt.columns]
+    shap_src = tgt.loc[tgt.mean(axis=1).sort_values(ascending=False).index[:10]].round(3)
+    shap_src.loc["snowmelt target/source"] = [round(imp.loc["snowmelt_30d", f"{k} (target)"]
+                                                    / imp.loc["snowmelt_30d", f"{k} (source)"], 2) for k in tgt.columns]
+    shap_src = shap_src.reset_index().rename(columns={"index": "predictor"})
     return "\n\n".join([
         "# Supplementary Materials",
         "**How Well Do Machine-Learning Flood Extent Models Transfer to Unseen Regions? A Global Assessment "
@@ -123,6 +136,14 @@ def supplementary():
         "**Table S8.** Coverage of marginal and class-conditional (Mondrian) 90% conformal sets on each unseen "
         "continent (XGBoost, Platt-calibrated on source events).",
         table_md(cov),
+        "**Table S9.** Mean |SHAP| of XGBoost models trained without the continent they explain: values on "
+        "4000 samples of each held-out continent (target) and, for snowmelt, the ratio to the same model's "
+        "training samples (source). Ten most important predictors.",
+        table_md(shap_src),
+        "**Table S10.** XGBoost ROC-AUC under country and continent hold-outs with events assigned to their "
+        "DFO primary country (main design) and with every training event that touches the test region removed "
+        "(strict). Test sets are identical.",
+        table_md(strict),
     ])
 
 

@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "alpha": 0.1,
+  "features": [
+    "elevation",
+    "slope",
+    "hand",
+    "log_upa",
+    "twi",
+    "dist_river",
+    "precip_event",
+    "precip_7d",
+    "precip_30d",
+    "sm_antecedent",
+    "snowmelt_30d",
+    "lc_forest",
+    "lc_shrub_grass",
+    "lc_wetland",
+    "lc_cropland",
+    "lc_urban",
+    "lc_barren_snow"
+  ]
+}

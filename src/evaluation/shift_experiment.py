@@ -1,14 +1,18 @@
 """M04: does calibration / conformal coverage learned in training regions survive in a new region?
 
 For each held-out region R (e.g. a continent):
-  training-region events -> split BY EVENT into fit (70%) / calibration (15%) / in-distribution test (15%)
-  model fitted on fit; Platt/isotonic + conformal threshold fitted on calibration
+  training-region events -> split BY EVENT into fit (70%) / probability calibration (7.5%) /
+  conformal calibration (7.5%) / in-distribution test (15%)
+  model fitted on fit; Platt/isotonic fitted on the probability-calibration events; conformal threshold
+  computed on the separate conformal-calibration events, so the conformal scores are independent of the
+  fitted calibrator
   evaluated on: in-distribution test (new events, same regions) and R (new region)
 Few-shot variant: recalibrate with k labelled samples from R and evaluate on R. Two designs:
   "pixels"   k pixels drawn from anywhere in R, evaluated on the other pixels of R. Calibration and test
              pixels share events, so this is optimistic (kept for comparison).
   "events_n" k pixels drawn from n random events of R, evaluated only on the OTHER events of R
              (the realistic case: a few locally mapped floods, then prediction elsewhere in the region).
+  In both designs the k labels are split in half: Platt on one half, conformal threshold on the other.
 Each held-out evaluation is reported with marginal and class-conditional (Mondrian) conformal sets.
 """
 
@@ -21,10 +25,10 @@ from src.evaluation.uncertainty import (Calibrator, conformal_threshold, conform
 from src.models.baselines import make_model
 
 
-def _event_split(events: np.ndarray, rng, fracs=(0.7, 0.15)):
+def _event_split(events: np.ndarray, rng, fracs=(0.7, 0.075, 0.075)):
     e = rng.permutation(events)
-    a, b = int(len(e) * fracs[0]), int(len(e) * (fracs[0] + fracs[1]))
-    return set(e[:a]), set(e[a:b]), set(e[b:])
+    a, b, c = (int(len(e) * f) for f in np.cumsum(fracs))
+    return set(e[:a]), set(e[a:b]), set(e[b:c]), set(e[c:])
 
 
 def _evaluate(y, p_raw, calibrators, qhats, alpha):
@@ -44,22 +48,23 @@ def run_shift(df: pd.DataFrame, features, region_col: str = "continent", model: 
     for region in sorted(df[region_col].unique()):
         rng = np.random.default_rng(seed)
         src, tgt = df[df[region_col] != region], df[df[region_col] == region]
-        fit_ev, cal_ev, id_ev = _event_split(src["event_id"].unique(), rng)
-        fit, cal, idt = (src[src.event_id.isin(s)] for s in (fit_ev, cal_ev, id_ev))
+        fit_ev, pcal_ev, ccal_ev, id_ev = _event_split(src["event_id"].unique(), rng)
+        fit, pcal, ccal, idt = (src[src.event_id.isin(s)] for s in (fit_ev, pcal_ev, ccal_ev, id_ev))
 
         m = make_model(model, seed)
         w = fit[sample_weight_col].to_numpy() if sample_weight_col else None
         m.fit(fit[features].to_numpy(), fit["label"].to_numpy(), sample_weight=w) if model != "lr" else \
             m.fit(fit[features].to_numpy(), fit["label"].to_numpy(), logisticregression__sample_weight=w)
-        p_cal = m.predict_proba(cal[features].to_numpy())[:, 1]
+        p_pcal = m.predict_proba(pcal[features].to_numpy())[:, 1]
+        p_ccal = m.predict_proba(ccal[features].to_numpy())[:, 1]
         calibrators = {"none": None,
-                       "platt": Calibrator("platt").fit(p_cal, cal["label"]),
-                       "isotonic": Calibrator("isotonic").fit(p_cal, cal["label"])}
+                       "platt": Calibrator("platt").fit(p_pcal, pcal["label"]),
+                       "isotonic": Calibrator("isotonic").fit(p_pcal, pcal["label"])}
         qhats = {}
         for k, c in calibrators.items():
-            pc = p_cal if c is None else c.transform(p_cal)
-            qhats[k] = {"marginal": conformal_threshold(pc, cal["label"], alpha),
-                        "mondrian": conformal_threshold_mondrian(pc, cal["label"].to_numpy(), alpha)}
+            pc = p_ccal if c is None else c.transform(p_ccal)
+            qhats[k] = {"marginal": conformal_threshold(pc, ccal["label"], alpha),
+                        "mondrian": conformal_threshold_mondrian(pc, ccal["label"].to_numpy(), alpha)}
 
         base = {"region": region, "model": model, "weights": sample_weight_col or "none"}
         for split_name, part in (("in_distribution", idt), ("held_out_region", tgt)):
@@ -85,10 +90,11 @@ def run_shift(df: pd.DataFrame, features, region_col: str = "continent", model: 
                         in_cal = np.isin(ev_tgt, cal_events)
                         c_idx = r.permutation(np.flatnonzero(in_cal))[:k]
                         e_idx = np.flatnonzero(~in_cal)
-                    if len(np.unique(y_tgt[c_idx])) < 2:
+                    p_idx, q_idx = c_idx[: len(c_idx) // 2], c_idx[len(c_idx) // 2:]
+                    if len(np.unique(y_tgt[p_idx])) < 2 or len(np.unique(y_tgt[q_idx])) < 2:
                         continue
-                    cal_k = Calibrator("platt").fit(p_tgt[c_idx], y_tgt[c_idx])
-                    q_k = conformal_threshold(cal_k.transform(p_tgt[c_idx]), y_tgt[c_idx], alpha)
+                    cal_k = Calibrator("platt").fit(p_tgt[p_idx], y_tgt[p_idx])
+                    q_k = conformal_threshold(cal_k.transform(p_tgt[q_idx]), y_tgt[q_idx], alpha)
                     p_e = cal_k.transform(p_tgt[e_idx])
                     rows.append({**base, "split": "held_out_region_fewshot", "design": design, "k_target": k,
                                  "rep": rep, "calibration": "platt_local", "conformal": "marginal",
